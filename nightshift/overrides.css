@@ -1,0 +1,43 @@
+
+/* ===== nightshift: augenschonender Nachtmodus (überschreibt nur .theme-dark) =====
+   Idee: kein Fast-Schwarz, kein Fast-Weiß, gedämpfte Akzente.
+   Kontrast Text/Hintergrund ~10:1 statt 16:1, Akzente ≥ 6:1 (WCAG AA bleibt erfüllt). */
+.theme-dark {
+  --mc-bg: #1a1b20;
+  --mc-surface: #202227;
+  --mc-code-bg: #1e1f24;
+  --mc-border: #2c2f36;
+  --mc-green: #62b896;
+  --mc-green-hover: #74c6a5;
+  --mc-text: #c5c9d0;
+  --mc-code-text: #a9afb8;
+  --mc-muted: #6e747e;
+  --mc-dim: #8b929c;
+  --mc-amber: #d4a35e;
+  --mc-red: #d98080;
+  --mc-indigo: #8f93db;
+  --mc-violet: #ab9fd8;
+  --mc-pink: #d38fb2;
+  --mc-orange: #d6956a;
+
+  --accent-h: 156;
+  --accent-s: 37%;
+  --accent-l: 55%;
+
+  --background-modifier-border-hover: #383c44;
+  --background-modifier-hover: rgba(255, 255, 255, 0.035);
+  --background-modifier-active-hover: rgba(98, 184, 150, 0.10);
+  --text-selection: rgba(98, 184, 150, 0.18);
+  --text-highlight-bg: rgba(212, 163, 94, 0.20);
+  --text-on-accent: #1a1b20;
+  --text-on-accent-inverted: #1a1b20;
+
+  --color-red: var(--mc-red);
+  --color-orange: var(--mc-orange);
+  --color-yellow: var(--mc-amber);
+  --color-blue: var(--mc-indigo);
+  --color-purple: var(--mc-violet);
+  --color-pink: var(--mc-pink);
+}
+/* Bilder nachts leicht abdunkeln, beim Darüberfahren voll */
+.theme-dark .markdown-rendered img:not(:hover) { filter: brightness(0.88); }
