@@ -42,45 +42,45 @@
 /* Bilder nachts leicht abdunkeln, beim Darüberfahren voll */
 .theme-dark .markdown-rendered img:not(:hover) { filter: brightness(0.88); }
 
-/* ===== nightshift hell: „Papier statt Bildschirm“ =====
-   Warmes Off-White statt Reinweiß, Graphit statt Fast-Schwarz (~11:1 statt 17:1),
-   Akzente wie Tinte: gleiche Farbtöne, tiefer und ruhiger (alle ≥ 4,9:1 auch auf Flächen). */
+/* ===== nightshift hell: „Nebel“ =====
+   Neutrales, leicht kühles Hellgrau statt Reinweiß (kein Gelbstich), Graphit statt Fast-Schwarz (~11:1 statt 17:1),
+   Akzente gleiche Farbtöne, tiefer und ruhiger (alle ≥ 5:1 auch auf Flächen). */
 .theme-light {
-  --mc-bg: #f4f2ec;
-  --mc-surface: #ebe8e0;
-  --mc-code-bg: #ece9e1;
-  --mc-border: #dcd8cd;
-  --mc-green: #2a6f57;
-  --mc-green-hover: #215a46;
-  --mc-text: #33353b;
-  --mc-code-text: #43464d;
-  --mc-muted: #7b808a;
-  --mc-dim: #585e69;
+  --mc-bg: #f0f1f3;
+  --mc-surface: #e6e8eb;
+  --mc-code-bg: #e8eaed;
+  --mc-border: #d5d8dd;
+  --mc-green: #2a6c5a;
+  --mc-green-hover: #215748;
+  --mc-text: #2f3238;
+  --mc-code-text: #40444b;
+  --mc-muted: #7a7f88;
+  --mc-dim: #575d68;
 
-  --accent-h: 158;
-  --accent-s: 45%;
-  --accent-l: 30%;
+  --accent-h: 164;
+  --accent-s: 44%;
+  --accent-l: 29%;
 
   --background-primary-alt: var(--mc-surface);
-  --background-modifier-border-hover: #c9c4b7;
-  --background-modifier-hover: rgba(60, 50, 30, 0.05);
-  --background-modifier-active-hover: rgba(42, 111, 87, 0.10);
-  --background-modifier-form-field: #faf9f5;
-  --text-selection: rgba(42, 111, 87, 0.15);
-  --text-highlight-bg: rgba(214, 160, 60, 0.28);
-  --text-on-accent: #f4f2ec;
-  --text-on-accent-inverted: #f4f2ec;
+  --background-modifier-border-hover: #c3c7ce;
+  --background-modifier-hover: rgba(20, 30, 45, 0.045);
+  --background-modifier-active-hover: rgba(42, 108, 90, 0.10);
+  --background-modifier-form-field: #f7f8f9;
+  --text-selection: rgba(42, 108, 90, 0.15);
+  --text-highlight-bg: rgba(240, 190, 60, 0.30);
+  --text-on-accent: #f0f1f3;
+  --text-on-accent-inverted: #f0f1f3;
 
-  --color-red: #a33d3d;
-  --color-orange: #954e1d;
-  --color-yellow: #855612;
-  --color-blue: #4f52a8;
-  --color-purple: #64519e;
-  --color-pink: #964169;
+  --color-red: #a23c3f;
+  --color-orange: #924d1f;
+  --color-yellow: #835515;
+  --color-blue: #4b50a6;
+  --color-purple: #62509d;
+  --color-pink: #94406a;
 
-  --code-keyword: #64519e;
-  --code-string: #855612;
-  --code-value: #964169;
-  --code-property: #4f52a8;
-  --code-tag: #a33d3d;
+  --code-keyword: #62509d;
+  --code-string: #835515;
+  --code-value: #94406a;
+  --code-property: #4b50a6;
+  --code-tag: #a23c3f;
 }
