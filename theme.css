@@ -1,10 +1,10 @@
 /* missionctl – Obsidian-Theme nach den Farben von missionctl.sh (hell + dunkel).
    Quelle: :root bzw. :root[data-theme=light] in missionctl.sh/_astro/Layout.*.css (Stand 16.11.2026).
-   Schrift: Inter (Text), JetBrains Mono (Überschriften, Code, Oberflächen-Akzente). */
+   Schrift: Systemschrift SF Pro (Text, bewusst kein Inter), JetBrains Mono (Überschriften, Code, Oberflächen-Akzente). */
 
 body {
-  --font-text-theme: Inter, system-ui, sans-serif;
-  --font-interface-theme: Inter, system-ui, sans-serif;
+  --font-text-theme: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+  --font-interface-theme: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
   --font-monospace-theme: "JetBrains Mono", "JetBrainsMono NF", "JetBrainsMono Nerd Font", "Fira Code", monospace;
   --mc-mono: var(--font-monospace-theme);
 
