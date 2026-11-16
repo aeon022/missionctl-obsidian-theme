@@ -1,7 +1,7 @@
-/* missionctl – Obsidian-Theme nach den Farben von missionctl.sh, augenschonend gedämpft:
-   dunkel „Graphit“ (~10:1 statt 16:1), hell „Nebel“ (~11:1 statt 17:1), Akzente entsättigt.
-   Quelle: :root bzw. :root[data-theme=light] in missionctl.sh/_astro/Layout.*.css (Stand 16.11.2026).
-   Schrift: Systemschrift SF Pro (Text, bewusst kein Inter), JetBrains Mono (Überschriften, Code, Oberflächen-Akzente). */
+/* missionctl – an eye-friendly terminal theme for Obsidian, based on the missionctl.sh palette.
+   Dark "Graphite" (~10:1 text contrast instead of 16:1) and light "Fog" (~11:1 instead of 17:1),
+   desaturated accents (all >= 5:1), SF Pro / system UI + JetBrains Mono, terminal-style callouts.
+   https://missionctl.sh · MIT License · (c) 2026 Gerwin Weiher */
 
 body {
   --font-text-theme: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;

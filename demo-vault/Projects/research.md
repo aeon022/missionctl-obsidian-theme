@@ -1,0 +1,3 @@
+# research
+
+Notes and sources.

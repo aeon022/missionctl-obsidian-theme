@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1600" height="900" viewBox="0 0 1600 900">
+<rect x="0" y="0" width="800" height="900" fill="#1a1b20"/>
+<rect x="0" y="0" width="210" height="900" fill="#202227"/>
+<line x1="210" y1="0" x2="210" y2="900" stroke="#2c2f36"/>
+<text x="22" y="48" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="15" fill="#8b929c">VAULT</text>
+<text x="22" y="86" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="16" fill="#c5c9d0">Daily</text>
+<text x="22" y="120" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="16" fill="#c5c9d0">Projects</text>
+<rect x="12" y="132" width="186" height="30" rx="5" fill="#62b896" fill-opacity="0.14"/>
+<text x="22" y="154" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="16" fill="#62b896">  launch-plan.md</text>
+<text x="22" y="188" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="16" fill="#c5c9d0">  research.md</text>
+<text x="22" y="222" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="16" fill="#c5c9d0">Reading</text>
+<text x="22" y="256" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="16" fill="#c5c9d0">Templates</text>
+<text x="22" y="870" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="13" fill="#6e747e">1,284 words · v1.2</text>
+<text x="258" y="92" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="34" font-weight="700" fill="#c5c9d0"><tspan fill="#62b896">&gt; </tspan>Launch plan</text>
+<text x="258" y="150" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="24" font-weight="700" fill="#c5c9d0"><tspan fill="#6e747e"># </tspan>Goals</text>
+<rect x="258" y="176" width="454" height="11" rx="5" fill="#c5c9d0" fill-opacity="0.55"/>
+<rect x="258" y="204" width="425" height="11" rx="5" fill="#c5c9d0" fill-opacity="0.55"/>
+<rect x="258" y="232" width="296" height="11" rx="5" fill="#c5c9d0" fill-opacity="0.55"/>
+<text x="258" y="300" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="18" fill="#c5c9d0">Ship the <tspan fill="#62b896" text-decoration="underline">beta</tspan> before <tspan font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" fill="#a9afb8">v1.0</tspan> · <tspan fill="#d4a35e">#release</tspan></text>
+<rect x="258" y="336" width="494" height="96" rx="6" fill="#1e1f24" stroke="#2c2f36"/>
+<rect x="258" y="336" width="4" height="96" fill="#62b896"/>
+<text x="280" y="368" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="15" fill="#62b896"><tspan fill="#6e747e">$ </tspan>note</text>
+<rect x="280" y="388" width="360" height="10" rx="5" fill="#c5c9d0" fill-opacity="0.5"/>
+<rect x="280" y="408" width="225" height="10" rx="5" fill="#c5c9d0" fill-opacity="0.5"/>
+<rect x="258" y="455" width="17" height="17" rx="4" fill="#62b896" stroke="#62b896"/>
+<text x="288" y="470" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="17" fill="#6e747e">Draft announcement</text>
+<rect x="258" y="489" width="17" height="17" rx="4" fill="none" stroke="#8b929c"/>
+<text x="288" y="504" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="17" fill="#c5c9d0">Record demo video</text>
+<rect x="258" y="523" width="17" height="17" rx="4" fill="none" stroke="#8b929c"/>
+<text x="288" y="538" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="17" fill="#c5c9d0">Submit to community</text>
+<rect x="258" y="590" width="494" height="150" rx="6" fill="#1e1f24" stroke="#2c2f36"/>
+<text x="280" y="632" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="17" xml:space="preserve"><tspan fill="#6e747e">$ </tspan><tspan fill="#62b896">taskctl </tspan><tspan fill="#a9afb8">today </tspan><tspan fill="#ab9fd8">--json</tspan></text>
+<text x="280" y="668" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="17" xml:space="preserve"><tspan fill="#6e747e"># </tspan><tspan fill="#6e747e">3 due · 1 overdue</tspan></text>
+<text x="280" y="704" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="17" xml:space="preserve"><tspan fill="#8f93db">status</tspan><tspan fill="#8b929c">: </tspan><tspan fill="#d4a35e">"scheduled"</tspan></text>
+<text x="776" y="872" text-anchor="end" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="14" fill="#6e747e">dark · graphite</text>
+<rect x="800" y="0" width="800" height="900" fill="#f0f1f3"/>
+<rect x="800" y="0" width="210" height="900" fill="#e6e8eb"/>
+<line x1="1010" y1="0" x2="1010" y2="900" stroke="#d5d8dd"/>
+<text x="822" y="48" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="15" fill="#575d68">VAULT</text>
+<text x="822" y="86" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="16" fill="#2f3238">Daily</text>
+<text x="822" y="120" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="16" fill="#2f3238">Projects</text>
+<rect x="812" y="132" width="186" height="30" rx="5" fill="#2a6c5a" fill-opacity="0.14"/>
+<text x="822" y="154" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="16" fill="#2a6c5a">  launch-plan.md</text>
+<text x="822" y="188" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="16" fill="#2f3238">  research.md</text>
+<text x="822" y="222" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="16" fill="#2f3238">Reading</text>
+<text x="822" y="256" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="16" fill="#2f3238">Templates</text>
+<text x="822" y="870" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="13" fill="#7a7f88">1,284 words · v1.2</text>
+<text x="1058" y="92" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="34" font-weight="700" fill="#2f3238"><tspan fill="#2a6c5a">&gt; </tspan>Launch plan</text>
+<text x="1058" y="150" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="24" font-weight="700" fill="#2f3238"><tspan fill="#7a7f88"># </tspan>Goals</text>
+<rect x="1058" y="176" width="454" height="11" rx="5" fill="#2f3238" fill-opacity="0.55"/>
+<rect x="1058" y="204" width="425" height="11" rx="5" fill="#2f3238" fill-opacity="0.55"/>
+<rect x="1058" y="232" width="296" height="11" rx="5" fill="#2f3238" fill-opacity="0.55"/>
+<text x="1058" y="300" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="18" fill="#2f3238">Ship the <tspan fill="#2a6c5a" text-decoration="underline">beta</tspan> before <tspan font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" fill="#40444b">v1.0</tspan> · <tspan fill="#835515">#release</tspan></text>
+<rect x="1058" y="336" width="494" height="96" rx="6" fill="#e8eaed" stroke="#d5d8dd"/>
+<rect x="1058" y="336" width="4" height="96" fill="#2a6c5a"/>
+<text x="1080" y="368" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="15" fill="#2a6c5a"><tspan fill="#7a7f88">$ </tspan>note</text>
+<rect x="1080" y="388" width="360" height="10" rx="5" fill="#2f3238" fill-opacity="0.5"/>
+<rect x="1080" y="408" width="225" height="10" rx="5" fill="#2f3238" fill-opacity="0.5"/>
+<rect x="1058" y="455" width="17" height="17" rx="4" fill="#2a6c5a" stroke="#2a6c5a"/>
+<text x="1088" y="470" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="17" fill="#7a7f88">Draft announcement</text>
+<rect x="1058" y="489" width="17" height="17" rx="4" fill="none" stroke="#575d68"/>
+<text x="1088" y="504" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="17" fill="#2f3238">Record demo video</text>
+<rect x="1058" y="523" width="17" height="17" rx="4" fill="none" stroke="#575d68"/>
+<text x="1088" y="538" font-family="SF Pro Text, Helvetica Neue, Helvetica, sans-serif" font-size="17" fill="#2f3238">Submit to community</text>
+<rect x="1058" y="590" width="494" height="150" rx="6" fill="#e8eaed" stroke="#d5d8dd"/>
+<text x="1080" y="632" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="17" xml:space="preserve"><tspan fill="#7a7f88">$ </tspan><tspan fill="#2a6c5a">taskctl </tspan><tspan fill="#40444b">today </tspan><tspan fill="#62509d">--json</tspan></text>
+<text x="1080" y="668" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="17" xml:space="preserve"><tspan fill="#7a7f88"># </tspan><tspan fill="#7a7f88">3 due · 1 overdue</tspan></text>
+<text x="1080" y="704" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="17" xml:space="preserve"><tspan fill="#4b50a6">status</tspan><tspan fill="#575d68">: </tspan><tspan fill="#835515">"scheduled"</tspan></text>
+<text x="1576" y="872" text-anchor="end" font-family="JetBrainsMono NF, JetBrains Mono, Menlo, monospace" font-size="14" fill="#7a7f88">light · fog</text>
+</svg>
