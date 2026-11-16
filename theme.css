@@ -1,0 +1,204 @@
+/* missionctl – Obsidian-Theme nach den Farben von missionctl.sh (hell + dunkel).
+   Quelle: :root bzw. :root[data-theme=light] in missionctl.sh/_astro/Layout.*.css (Stand 16.11.2026).
+   Schrift: Inter (Text), JetBrains Mono (Überschriften, Code, Oberflächen-Akzente). */
+
+body {
+  --font-text-theme: Inter, system-ui, sans-serif;
+  --font-interface-theme: Inter, system-ui, sans-serif;
+  --font-monospace-theme: "JetBrains Mono", "JetBrainsMono NF", "JetBrainsMono Nerd Font", "Fira Code", monospace;
+  --mc-mono: var(--font-monospace-theme);
+
+  /* Akzentfarben der Seite (Verlauf/Badges) */
+  --mc-amber: #f59e0b;
+  --mc-red: #ef4444;
+  --mc-indigo: #6366f1;
+  --mc-violet: #a78bfa;
+  --mc-pink: #ec4899;
+  --mc-orange: #fb923c;
+
+  --h1-weight: 700;
+  --h2-weight: 700;
+  --h3-weight: 600;
+  --radius-s: 4px;
+  --radius-m: 6px;
+  --radius-l: 10px;
+}
+
+/* ---------- Dunkel (Standard der Seite) ---------- */
+.theme-dark {
+  --mc-bg: #0a0a0f;
+  --mc-surface: #111118;
+  --mc-code-bg: #0d0d14;
+  --mc-border: #1e1e2e;
+  --mc-green: #00d97e;
+  --mc-green-hover: #00c070;
+  --mc-text: #e2e8f0;
+  --mc-code-text: #a0aec0;
+  --mc-muted: #6b7a90;
+  --mc-dim: #718096;
+
+  --accent-h: 155;
+  --accent-s: 100%;
+  --accent-l: 43%;
+
+  --background-primary: var(--mc-bg);
+  --background-primary-alt: var(--mc-code-bg);
+  --background-secondary: var(--mc-surface);
+  --background-secondary-alt: var(--mc-code-bg);
+  --background-modifier-border: var(--mc-border);
+  --background-modifier-border-hover: #2a2a3e;
+  --background-modifier-border-focus: var(--mc-green);
+  --background-modifier-hover: rgba(255, 255, 255, 0.05);
+  --background-modifier-active-hover: rgba(0, 217, 126, 0.12);
+  --background-modifier-form-field: var(--mc-code-bg);
+  --text-selection: rgba(0, 217, 126, 0.22);
+  --text-highlight-bg: rgba(245, 158, 11, 0.28);
+  --text-on-accent: #0a0a0f;
+  --text-on-accent-inverted: #0a0a0f;
+
+  --text-normal: var(--mc-text);
+  --text-muted: var(--mc-dim);
+  --text-faint: var(--mc-muted);
+  --text-accent: var(--mc-green);
+  --text-accent-hover: var(--mc-green-hover);
+  --interactive-accent: var(--mc-green);
+  --interactive-accent-hover: var(--mc-green-hover);
+
+  --color-red: var(--mc-red);
+  --color-orange: var(--mc-orange);
+  --color-yellow: var(--mc-amber);
+  --color-green: var(--mc-green);
+  --color-blue: var(--mc-indigo);
+  --color-purple: var(--mc-violet);
+  --color-pink: var(--mc-pink);
+
+  --code-background: var(--mc-code-bg);
+  --code-normal: var(--mc-code-text);
+  --code-comment: var(--mc-muted);
+  --code-keyword: var(--mc-violet);
+  --code-function: var(--mc-green);
+  --code-string: var(--mc-amber);
+  --code-value: var(--mc-pink);
+  --code-property: var(--mc-indigo);
+  --code-tag: var(--mc-red);
+  --code-operator: var(--mc-dim);
+  --code-punctuation: var(--mc-dim);
+}
+
+/* ---------- Hell ---------- */
+.theme-light {
+  --mc-bg: #ffffff;
+  --mc-surface: #f5f5f7;
+  --mc-code-bg: #eef0f3;
+  --mc-border: #e2e8f0;
+  --mc-green: #047857;
+  --mc-green-hover: #065f46;
+  --mc-text: #1a1a28;
+  --mc-code-text: #3d4451;
+  --mc-muted: #627080;
+  --mc-dim: #5a6472;
+
+  --accent-h: 163;
+  --accent-s: 94%;
+  --accent-l: 24%;
+
+  --background-primary: var(--mc-bg);
+  --background-primary-alt: var(--mc-surface);
+  --background-secondary: var(--mc-surface);
+  --background-secondary-alt: var(--mc-code-bg);
+  --background-modifier-border: var(--mc-border);
+  --background-modifier-border-hover: #cbd5e1;
+  --background-modifier-border-focus: var(--mc-green);
+  --background-modifier-hover: rgba(0, 0, 0, 0.04);
+  --background-modifier-active-hover: rgba(4, 120, 87, 0.10);
+  --background-modifier-form-field: var(--mc-bg);
+  --text-selection: rgba(4, 120, 87, 0.16);
+  --text-highlight-bg: rgba(245, 158, 11, 0.25);
+  --text-on-accent: #ffffff;
+  --text-on-accent-inverted: #ffffff;
+
+  --text-normal: var(--mc-text);
+  --text-muted: var(--mc-dim);
+  --text-faint: var(--mc-muted);
+  --text-accent: var(--mc-green);
+  --text-accent-hover: var(--mc-green-hover);
+  --interactive-accent: var(--mc-green);
+  --interactive-accent-hover: var(--mc-green-hover);
+
+  --color-red: #dc2626;
+  --color-orange: #ea580c;
+  --color-yellow: #b45309;
+  --color-green: var(--mc-green);
+  --color-blue: #4f46e5;
+  --color-purple: #7c3aed;
+  --color-pink: #db2777;
+
+  --code-background: var(--mc-code-bg);
+  --code-normal: var(--mc-code-text);
+  --code-comment: var(--mc-muted);
+  --code-keyword: #7c3aed;
+  --code-function: var(--mc-green);
+  --code-string: #b45309;
+  --code-value: #db2777;
+  --code-property: #4f46e5;
+  --code-tag: #dc2626;
+  --code-operator: var(--mc-dim);
+  --code-punctuation: var(--mc-dim);
+}
+
+/* ---------- Gemeinsam: Terminal-Look ---------- */
+body {
+  --link-color: var(--text-accent);
+  --link-color-hover: var(--text-accent-hover);
+  --link-external-color: var(--text-accent);
+  --tag-color: var(--text-accent);
+  --tag-background: rgba(var(--mono-rgb-100), 0.04);
+  --tag-border-color: var(--background-modifier-border);
+  --checkbox-color: var(--interactive-accent);
+  --blockquote-border-color: var(--interactive-accent);
+  --hr-color: var(--background-modifier-border);
+  --h1-font: var(--mc-mono);
+  --h2-font: var(--mc-mono);
+  --h3-font: var(--mc-mono);
+  --h1-color: var(--text-normal);
+  --h2-color: var(--text-normal);
+  --h3-color: var(--text-accent);
+  --h4-color: var(--text-muted);
+  --inline-title-font: var(--mc-mono);
+  --inline-title-weight: 700;
+  --table-header-background: var(--background-secondary);
+  --titlebar-background: var(--background-secondary);
+  --ribbon-background: var(--background-secondary);
+  --status-bar-background: var(--background-secondary);
+  --status-bar-font-size: 11px;
+}
+
+/* Prompt-Zeichen vor H1/H2 wie im Terminal */
+.markdown-rendered h1::before { content: "> "; color: var(--text-accent); }
+.markdown-rendered h2::before { content: "# "; color: var(--text-faint); }
+
+.status-bar,
+.nav-file-tag,
+.workspace-tab-header-inner-title,
+.view-header-title {
+  font-family: var(--mc-mono);
+}
+.status-bar { color: var(--text-faint); }
+
+.markdown-rendered code,
+.cm-s-obsidian span.cm-inline-code {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  padding: 0.05em 0.3em;
+}
+
+.markdown-rendered table th {
+  font-family: var(--mc-mono);
+  font-size: 0.85em;
+  letter-spacing: 0.02em;
+}
+
+.callout { border: 1px solid var(--background-modifier-border); }
+
+/* Cursor in Akzentfarbe */
+.cm-editor .cm-cursor { border-left-color: var(--text-accent); border-left-width: 2px; }
