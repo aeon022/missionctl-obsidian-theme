@@ -1,4 +1,5 @@
-/* missionctl – Obsidian-Theme nach den Farben von missionctl.sh (hell + dunkel).
+/* missionctl – Obsidian-Theme nach den Farben von missionctl.sh, augenschonend gedämpft:
+   dunkel „Graphit“ (~10:1 statt 16:1), hell „Nebel“ (~11:1 statt 17:1), Akzente entsättigt.
    Quelle: :root bzw. :root[data-theme=light] in missionctl.sh/_astro/Layout.*.css (Stand 16.11.2026).
    Schrift: Systemschrift SF Pro (Text, bewusst kein Inter), JetBrains Mono (Überschriften, Code, Oberflächen-Akzente). */
 
@@ -26,35 +27,35 @@ body {
 
 /* ---------- Dunkel (Standard der Seite) ---------- */
 .theme-dark {
-  --mc-bg: #0a0a0f;
-  --mc-surface: #111118;
-  --mc-code-bg: #0d0d14;
-  --mc-border: #1e1e2e;
-  --mc-green: #00d97e;
-  --mc-green-hover: #00c070;
-  --mc-text: #e2e8f0;
-  --mc-code-text: #a0aec0;
-  --mc-muted: #6b7a90;
-  --mc-dim: #718096;
+  --mc-bg: #1a1b20;
+  --mc-surface: #202227;
+  --mc-code-bg: #1e1f24;
+  --mc-border: #2c2f36;
+  --mc-green: #62b896;
+  --mc-green-hover: #74c6a5;
+  --mc-text: #c5c9d0;
+  --mc-code-text: #a9afb8;
+  --mc-muted: #6e747e;
+  --mc-dim: #8b929c;
 
-  --accent-h: 155;
-  --accent-s: 100%;
-  --accent-l: 43%;
+  --accent-h: 156;
+  --accent-s: 37%;
+  --accent-l: 55%;
 
   --background-primary: var(--mc-bg);
   --background-primary-alt: var(--mc-code-bg);
   --background-secondary: var(--mc-surface);
   --background-secondary-alt: var(--mc-code-bg);
   --background-modifier-border: var(--mc-border);
-  --background-modifier-border-hover: #2a2a3e;
+  --background-modifier-border-hover: #383c44;
   --background-modifier-border-focus: var(--mc-green);
-  --background-modifier-hover: rgba(255, 255, 255, 0.05);
-  --background-modifier-active-hover: rgba(0, 217, 126, 0.12);
+  --background-modifier-hover: rgba(255, 255, 255, 0.035);
+  --background-modifier-active-hover: rgba(98, 184, 150, 0.10);
   --background-modifier-form-field: var(--mc-code-bg);
-  --text-selection: rgba(0, 217, 126, 0.22);
-  --text-highlight-bg: rgba(245, 158, 11, 0.28);
-  --text-on-accent: #0a0a0f;
-  --text-on-accent-inverted: #0a0a0f;
+  --text-selection: rgba(98, 184, 150, 0.18);
+  --text-highlight-bg: rgba(212, 163, 94, 0.20);
+  --text-on-accent: #1a1b20;
+  --text-on-accent-inverted: #1a1b20;
 
   --text-normal: var(--mc-text);
   --text-muted: var(--mc-dim);
@@ -83,39 +84,45 @@ body {
   --code-tag: var(--mc-red);
   --code-operator: var(--mc-dim);
   --code-punctuation: var(--mc-dim);
+  --mc-amber: #d4a35e;
+  --mc-red: #d98080;
+  --mc-indigo: #8f93db;
+  --mc-violet: #ab9fd8;
+  --mc-pink: #d38fb2;
+  --mc-orange: #d6956a;
 }
 
 /* ---------- Hell ---------- */
 .theme-light {
-  --mc-bg: #ffffff;
-  --mc-surface: #f5f5f7;
-  --mc-code-bg: #eef0f3;
-  --mc-border: #e2e8f0;
-  --mc-green: #047857;
-  --mc-green-hover: #065f46;
-  --mc-text: #1a1a28;
-  --mc-code-text: #3d4451;
-  --mc-muted: #627080;
-  --mc-dim: #5a6472;
+  --mc-bg: #f0f1f3;
+  --mc-surface: #e6e8eb;
+  --mc-code-bg: #e8eaed;
+  --mc-border: #d5d8dd;
+  --mc-green: #2a6c5a;
+  --mc-green-hover: #215748;
+  --mc-text: #2f3238;
+  --mc-code-text: #40444b;
+  --mc-muted: #7a7f88;
+  --mc-dim: #575d68;
 
-  --accent-h: 163;
-  --accent-s: 94%;
-  --accent-l: 24%;
+  --accent-h: 164;
+  --accent-s: 44%;
+  --accent-l: 29%;
 
   --background-primary: var(--mc-bg);
   --background-primary-alt: var(--mc-surface);
   --background-secondary: var(--mc-surface);
   --background-secondary-alt: var(--mc-code-bg);
   --background-modifier-border: var(--mc-border);
-  --background-modifier-border-hover: #cbd5e1;
+  --background-modifier-border-hover: #c3c7ce;
   --background-modifier-border-focus: var(--mc-green);
-  --background-modifier-hover: rgba(0, 0, 0, 0.04);
-  --background-modifier-active-hover: rgba(4, 120, 87, 0.10);
-  --background-modifier-form-field: var(--mc-bg);
-  --text-selection: rgba(4, 120, 87, 0.16);
-  --text-highlight-bg: rgba(245, 158, 11, 0.25);
-  --text-on-accent: #ffffff;
-  --text-on-accent-inverted: #ffffff;
+  --background-modifier-hover: rgba(20, 30, 45, 0.045);
+  --background-modifier-active-hover: rgba(42, 108, 90, 0.10);
+  --background-modifier-form-field: #f7f8f9;
+  --text-selection: rgba(42, 108, 90, 0.15);
+  --text-highlight-bg: rgba(240, 190, 60, 0.30);
+  --text-on-accent: #f0f1f3;
+  --text-on-accent-inverted: #f0f1f3;
 
   --text-normal: var(--mc-text);
   --text-muted: var(--mc-dim);
@@ -125,23 +132,23 @@ body {
   --interactive-accent: var(--mc-green);
   --interactive-accent-hover: var(--mc-green-hover);
 
-  --color-red: #dc2626;
-  --color-orange: #ea580c;
-  --color-yellow: #b45309;
+  --color-red: #a23c3f;
+  --color-orange: #924d1f;
+  --color-yellow: #835515;
   --color-green: var(--mc-green);
-  --color-blue: #4f46e5;
-  --color-purple: #7c3aed;
-  --color-pink: #db2777;
+  --color-blue: #4b50a6;
+  --color-purple: #62509d;
+  --color-pink: #94406a;
 
   --code-background: var(--mc-code-bg);
   --code-normal: var(--mc-code-text);
   --code-comment: var(--mc-muted);
-  --code-keyword: #7c3aed;
+  --code-keyword: #62509d;
   --code-function: var(--mc-green);
-  --code-string: #b45309;
-  --code-value: #db2777;
-  --code-property: #4f46e5;
-  --code-tag: #dc2626;
+  --code-string: #835515;
+  --code-value: #94406a;
+  --code-property: #4b50a6;
+  --code-tag: #a23c3f;
   --code-operator: var(--mc-dim);
   --code-punctuation: var(--mc-dim);
 }
@@ -202,3 +209,6 @@ body {
 
 /* Cursor in Akzentfarbe */
 .cm-editor .cm-cursor { border-left-color: var(--text-accent); border-left-width: 2px; }
+
+/* Bilder nachts leicht abdunkeln, beim Darüberfahren voll */
+.theme-dark .markdown-rendered img:not(:hover) { filter: brightness(0.88); }
