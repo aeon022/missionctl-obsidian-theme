@@ -41,3 +41,46 @@
 }
 /* Bilder nachts leicht abdunkeln, beim Darüberfahren voll */
 .theme-dark .markdown-rendered img:not(:hover) { filter: brightness(0.88); }
+
+/* ===== nightshift hell: „Papier statt Bildschirm“ =====
+   Warmes Off-White statt Reinweiß, Graphit statt Fast-Schwarz (~11:1 statt 17:1),
+   Akzente wie Tinte: gleiche Farbtöne, tiefer und ruhiger (alle ≥ 4,9:1 auch auf Flächen). */
+.theme-light {
+  --mc-bg: #f4f2ec;
+  --mc-surface: #ebe8e0;
+  --mc-code-bg: #ece9e1;
+  --mc-border: #dcd8cd;
+  --mc-green: #2a6f57;
+  --mc-green-hover: #215a46;
+  --mc-text: #33353b;
+  --mc-code-text: #43464d;
+  --mc-muted: #7b808a;
+  --mc-dim: #585e69;
+
+  --accent-h: 158;
+  --accent-s: 45%;
+  --accent-l: 30%;
+
+  --background-primary-alt: var(--mc-surface);
+  --background-modifier-border-hover: #c9c4b7;
+  --background-modifier-hover: rgba(60, 50, 30, 0.05);
+  --background-modifier-active-hover: rgba(42, 111, 87, 0.10);
+  --background-modifier-form-field: #faf9f5;
+  --text-selection: rgba(42, 111, 87, 0.15);
+  --text-highlight-bg: rgba(214, 160, 60, 0.28);
+  --text-on-accent: #f4f2ec;
+  --text-on-accent-inverted: #f4f2ec;
+
+  --color-red: #a33d3d;
+  --color-orange: #954e1d;
+  --color-yellow: #855612;
+  --color-blue: #4f52a8;
+  --color-purple: #64519e;
+  --color-pink: #964169;
+
+  --code-keyword: #64519e;
+  --code-string: #855612;
+  --code-value: #964169;
+  --code-property: #4f52a8;
+  --code-tag: #a33d3d;
+}
