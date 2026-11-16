@@ -212,3 +212,19 @@ body {
 
 /* Bilder nachts leicht abdunkeln, beim Darüberfahren voll */
 .theme-dark .markdown-rendered img:not(:hover) { filter: brightness(0.88); }
+
+/* ---------- Callouts im Terminal-Stil ---------- */
+.callout {
+  --callout-radius: var(--radius-m);
+  background: var(--background-primary-alt);
+  border: 1px solid var(--background-modifier-border);
+  border-left: 3px solid rgb(var(--callout-color));
+  padding: 10px 14px;
+}
+.callout-title { font-family: var(--mc-mono); font-size: 0.82em; letter-spacing: 0.04em; text-transform: lowercase; }
+.callout-title-inner::before { content: "$ "; color: var(--text-faint); }
+.callout-icon { opacity: 0.8; }
+.callout[data-callout="todo"] .callout-title-inner::before,
+.callout[data-callout="task"] .callout-title-inner::before { content: "[ ] "; }
+.callout[data-callout="warning"] .callout-title-inner::before,
+.callout[data-callout="danger"] .callout-title-inner::before { content: "! "; }
