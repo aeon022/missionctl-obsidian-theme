@@ -8,20 +8,28 @@ name: missionctl
 id: missionctl-theme
 settings:
   - id: mc-palette
-    title: Farbschema (dunkel)
-    title.en: Colour scheme (dark)
+    title: Farbschema
+    title.en: Colour scheme
     type: class-select
     allowEmpty: false
     default: mc-graphite
     options:
       - label: Graphite
         value: mc-graphite
-      - label: Nord
-        value: mc-nord
+      - label: Catppuccin
+        value: mc-catppuccin
       - label: Dracula
         value: mc-dracula
       - label: Gruvbox
         value: mc-gruvbox
+      - label: Nord
+        value: mc-nord
+      - label: One Dark
+        value: mc-one-dark
+      - label: Solarized
+        value: mc-solarized
+      - label: Tokyo Night
+        value: mc-tokyo-night
 */
 
 body {
@@ -250,32 +258,49 @@ body {
 .callout[data-callout="warning"] .callout-title-inner::before,
 .callout[data-callout="danger"] .callout-title-inner::before { content: "! "; }
 
-/* ---------- Farbschemen (dunkel), wählbar über Style Settings / Style Manager ---------- */
-.theme-dark.mc-nord {
-  --mc-bg: #2e3440;
-  --mc-surface: #353c4a;
-  --mc-code-bg: #323846;
-  --mc-border: #434c5e;
-  --mc-text: #d8dee9;
-  --mc-code-text: #cdd4e0;
-  --mc-muted: #8892a6;
-  --mc-dim: #a9b3c6;
-  --mc-green: #a3be8c;
-  --mc-green-hover: #b5cfa0;
-  --mc-amber: #ebcb8b;
-  --mc-red: #e0929a;
-  --mc-indigo: #8fafd4;
-  --mc-violet: #c4a1bd;
-  --mc-pink: #d19cc0;
-  --mc-orange: #dc9a85;
-  --accent-h: 92;
-  --accent-s: 28%;
-  --accent-l: 65%;
-  --text-on-accent: var(--mc-bg);
-  --text-on-accent-inverted: var(--mc-bg);
-  --text-selection: color-mix(in srgb, var(--mc-green) 22%, transparent);
-  --background-modifier-active-hover: color-mix(in srgb, var(--mc-green) 12%, transparent);
-  --background-modifier-border-hover: color-mix(in srgb, var(--mc-border) 80%, var(--mc-text));
+/* ---------- Farbschemen (generiert: tools/palettes.py) ---------- */
+.theme-dark.mc-catppuccin {
+  --mc-bg: #1e1e2e;
+  --mc-surface: #262637;
+  --mc-code-bg: #232334;
+  --mc-border: #363649;
+  --mc-text: #cdd6f4;
+  --mc-code-text: #cdd6f4;
+  --mc-muted: #7f849c;
+  --mc-dim: #a6adc8;
+  --mc-green: #a6e3a1;
+  --mc-amber: #f9e2af;
+  --mc-red: #f38ba8;
+  --mc-indigo: #89b4fa;
+  --mc-violet: #cba6f7;
+  --mc-pink: #f5c2e7;
+  --mc-orange: #fab387;
+  --accent-h: 217;
+  --accent-s: 92%;
+  --accent-l: 76%;
+  --text-accent: #89b4fa;
+  --text-accent-hover: color-mix(in srgb, #89b4fa 80%, #cdd6f4);
+  --interactive-accent: #89b4fa;
+  --interactive-accent-hover: color-mix(in srgb, #89b4fa 80%, #cdd6f4);
+  --background-modifier-border-focus: #89b4fa;
+  --background-modifier-border-hover: color-mix(in srgb, #363649 80%, #cdd6f4);
+  --background-modifier-active-hover: color-mix(in srgb, #89b4fa 12%, transparent);
+  --text-selection: color-mix(in srgb, #89b4fa 22%, transparent);
+  --text-on-accent: #1e1e2e;
+  --text-on-accent-inverted: #1e1e2e;
+  --color-red: #f38ba8;
+  --color-orange: #fab387;
+  --color-yellow: #f9e2af;
+  --color-green: #a6e3a1;
+  --color-blue: #89b4fa;
+  --color-purple: #cba6f7;
+  --color-pink: #f5c2e7;
+  --code-keyword: #cba6f7;
+  --code-function: #89b4fa;
+  --code-string: #a6e3a1;
+  --code-value: #fab387;
+  --code-property: #f9e2af;
+  --code-tag: #f38ba8;
 }
 .theme-dark.mc-dracula {
   --mc-bg: #282a36;
@@ -283,25 +308,42 @@ body {
   --mc-code-bg: #2c2e3b;
   --mc-border: #44475a;
   --mc-text: #e6e6e0;
-  --mc-code-text: #d5d6d0;
+  --mc-code-text: #e6e6e0;
   --mc-muted: #8289ad;
   --mc-dim: #a7abc4;
-  --mc-green: #5fe07f;
-  --mc-green-hover: #7aee96;
-  --mc-amber: #e9ee8a;
-  --mc-red: #ff7b7b;
+  --mc-green: #50fa7b;
+  --mc-amber: #ffb86c;
+  --mc-red: #ff5555;
   --mc-indigo: #8be9fd;
-  --mc-violet: #bd9ffa;
-  --mc-pink: #ff8ccc;
+  --mc-violet: #bd93f9;
+  --mc-pink: #ff79c6;
   --mc-orange: #ffb86c;
-  --accent-h: 135;
-  --accent-s: 68%;
-  --accent-l: 63%;
-  --text-on-accent: var(--mc-bg);
-  --text-on-accent-inverted: var(--mc-bg);
-  --text-selection: color-mix(in srgb, var(--mc-green) 22%, transparent);
-  --background-modifier-active-hover: color-mix(in srgb, var(--mc-green) 12%, transparent);
-  --background-modifier-border-hover: color-mix(in srgb, var(--mc-border) 80%, var(--mc-text));
+  --accent-h: 191;
+  --accent-s: 97%;
+  --accent-l: 77%;
+  --text-accent: #8be9fd;
+  --text-accent-hover: color-mix(in srgb, #8be9fd 80%, #e6e6e0);
+  --interactive-accent: #8be9fd;
+  --interactive-accent-hover: color-mix(in srgb, #8be9fd 80%, #e6e6e0);
+  --background-modifier-border-focus: #8be9fd;
+  --background-modifier-border-hover: color-mix(in srgb, #44475a 80%, #e6e6e0);
+  --background-modifier-active-hover: color-mix(in srgb, #8be9fd 12%, transparent);
+  --text-selection: color-mix(in srgb, #8be9fd 22%, transparent);
+  --text-on-accent: #282a36;
+  --text-on-accent-inverted: #282a36;
+  --color-red: #ff5555;
+  --color-orange: #ffb86c;
+  --color-yellow: #ffb86c;
+  --color-green: #50fa7b;
+  --color-blue: #8be9fd;
+  --color-purple: #bd93f9;
+  --color-pink: #ff79c6;
+  --code-keyword: #bd93f9;
+  --code-function: #8be9fd;
+  --code-string: #50fa7b;
+  --code-value: #ffb86c;
+  --code-property: #ffb86c;
+  --code-tag: #ff5555;
 }
 .theme-dark.mc-gruvbox {
   --mc-bg: #282828;
@@ -309,23 +351,344 @@ body {
   --mc-code-bg: #2e2c2b;
   --mc-border: #45403d;
   --mc-text: #ddc7a1;
-  --mc-code-text: #d4be98;
+  --mc-code-text: #ddc7a1;
   --mc-muted: #928374;
   --mc-dim: #b0a08c;
-  --mc-green: #a9b665;
-  --mc-green-hover: #bdc97a;
-  --mc-amber: #e3ac4e;
-  --mc-red: #f2857c;
-  --mc-indigo: #8fb3a8;
+  --mc-green: #b8bb26;
+  --mc-amber: #fabd2f;
+  --mc-red: #f65c44;
+  --mc-indigo: #83a598;
   --mc-violet: #d3869b;
-  --mc-pink: #e09ab0;
-  --mc-orange: #e78a4e;
-  --accent-h: 69;
-  --accent-s: 35%;
-  --accent-l: 56%;
-  --text-on-accent: var(--mc-bg);
-  --text-on-accent-inverted: var(--mc-bg);
-  --text-selection: color-mix(in srgb, var(--mc-green) 22%, transparent);
-  --background-modifier-active-hover: color-mix(in srgb, var(--mc-green) 12%, transparent);
-  --background-modifier-border-hover: color-mix(in srgb, var(--mc-border) 80%, var(--mc-text));
+  --mc-pink: #d3869b;
+  --mc-orange: #fe8019;
+  --accent-h: 157;
+  --accent-s: 16%;
+  --accent-l: 58%;
+  --text-accent: #83a598;
+  --text-accent-hover: color-mix(in srgb, #83a598 80%, #ddc7a1);
+  --interactive-accent: #83a598;
+  --interactive-accent-hover: color-mix(in srgb, #83a598 80%, #ddc7a1);
+  --background-modifier-border-focus: #83a598;
+  --background-modifier-border-hover: color-mix(in srgb, #45403d 80%, #ddc7a1);
+  --background-modifier-active-hover: color-mix(in srgb, #83a598 12%, transparent);
+  --text-selection: color-mix(in srgb, #83a598 22%, transparent);
+  --text-on-accent: #282828;
+  --text-on-accent-inverted: #282828;
+  --color-red: #f65c44;
+  --color-orange: #fe8019;
+  --color-yellow: #fabd2f;
+  --color-green: #b8bb26;
+  --color-blue: #83a598;
+  --color-purple: #d3869b;
+  --color-pink: #d3869b;
+  --code-keyword: #d3869b;
+  --code-function: #83a598;
+  --code-string: #b8bb26;
+  --code-value: #fe8019;
+  --code-property: #fabd2f;
+  --code-tag: #f65c44;
+}
+.theme-dark.mc-nord {
+  --mc-bg: #2e3440;
+  --mc-surface: #353c4a;
+  --mc-code-bg: #323846;
+  --mc-border: #434c5e;
+  --mc-text: #d8dee9;
+  --mc-code-text: #d8dee9;
+  --mc-muted: #8892a6;
+  --mc-dim: #a9b3c6;
+  --mc-green: #a3be8c;
+  --mc-amber: #ebcb8b;
+  --mc-red: #c88d96;
+  --mc-indigo: #81a1c1;
+  --mc-violet: #b692b0;
+  --mc-pink: #b692b0;
+  --mc-orange: #d08b76;
+  --accent-h: 210;
+  --accent-s: 34%;
+  --accent-l: 63%;
+  --text-accent: #81a1c1;
+  --text-accent-hover: color-mix(in srgb, #81a1c1 80%, #d8dee9);
+  --interactive-accent: #81a1c1;
+  --interactive-accent-hover: color-mix(in srgb, #81a1c1 80%, #d8dee9);
+  --background-modifier-border-focus: #81a1c1;
+  --background-modifier-border-hover: color-mix(in srgb, #434c5e 80%, #d8dee9);
+  --background-modifier-active-hover: color-mix(in srgb, #81a1c1 12%, transparent);
+  --text-selection: color-mix(in srgb, #81a1c1 22%, transparent);
+  --text-on-accent: #2e3440;
+  --text-on-accent-inverted: #2e3440;
+  --color-red: #c88d96;
+  --color-orange: #d08b76;
+  --color-yellow: #ebcb8b;
+  --color-green: #a3be8c;
+  --color-blue: #81a1c1;
+  --color-purple: #b692b0;
+  --color-pink: #b692b0;
+  --code-keyword: #b692b0;
+  --code-function: #81a1c1;
+  --code-string: #a3be8c;
+  --code-value: #d08b76;
+  --code-property: #ebcb8b;
+  --code-tag: #c88d96;
+}
+.theme-dark.mc-one-dark {
+  --mc-bg: #282c34;
+  --mc-surface: #2f343e;
+  --mc-code-bg: #2c313a;
+  --mc-border: #3e4451;
+  --mc-text: #c2c8d4;
+  --mc-code-text: #c2c8d4;
+  --mc-muted: #7d8595;
+  --mc-dim: #9da5b4;
+  --mc-green: #98c379;
+  --mc-amber: #e5c07b;
+  --mc-red: #dd757e;
+  --mc-indigo: #61afef;
+  --mc-violet: #c678dd;
+  --mc-pink: #c678dd;
+  --mc-orange: #d19a66;
+  --accent-h: 207;
+  --accent-s: 82%;
+  --accent-l: 66%;
+  --text-accent: #61afef;
+  --text-accent-hover: color-mix(in srgb, #61afef 80%, #c2c8d4);
+  --interactive-accent: #61afef;
+  --interactive-accent-hover: color-mix(in srgb, #61afef 80%, #c2c8d4);
+  --background-modifier-border-focus: #61afef;
+  --background-modifier-border-hover: color-mix(in srgb, #3e4451 80%, #c2c8d4);
+  --background-modifier-active-hover: color-mix(in srgb, #61afef 12%, transparent);
+  --text-selection: color-mix(in srgb, #61afef 22%, transparent);
+  --text-on-accent: #282c34;
+  --text-on-accent-inverted: #282c34;
+  --color-red: #dd757e;
+  --color-orange: #d19a66;
+  --color-yellow: #e5c07b;
+  --color-green: #98c379;
+  --color-blue: #61afef;
+  --color-purple: #c678dd;
+  --color-pink: #c678dd;
+  --code-keyword: #c678dd;
+  --code-function: #61afef;
+  --code-string: #98c379;
+  --code-value: #d19a66;
+  --code-property: #e5c07b;
+  --code-tag: #dd757e;
+}
+.theme-dark.mc-solarized {
+  --mc-bg: #002b36;
+  --mc-surface: #073642;
+  --mc-code-bg: #052f3a;
+  --mc-border: #134552;
+  --mc-text: #b3bfbf;
+  --mc-code-text: #b3bfbf;
+  --mc-muted: #6c8289;
+  --mc-dim: #93a1a1;
+  --mc-green: #859900;
+  --mc-amber: #b58900;
+  --mc-red: #c87877;
+  --mc-indigo: #4295ce;
+  --mc-violet: #8a8ee0;
+  --mc-pink: #e0609f;
+  --mc-orange: #e0702f;
+  --accent-h: 204;
+  --accent-s: 59%;
+  --accent-l: 53%;
+  --text-accent: #4295ce;
+  --text-accent-hover: color-mix(in srgb, #4295ce 80%, #b3bfbf);
+  --interactive-accent: #4295ce;
+  --interactive-accent-hover: color-mix(in srgb, #4295ce 80%, #b3bfbf);
+  --background-modifier-border-focus: #4295ce;
+  --background-modifier-border-hover: color-mix(in srgb, #134552 80%, #b3bfbf);
+  --background-modifier-active-hover: color-mix(in srgb, #4295ce 12%, transparent);
+  --text-selection: color-mix(in srgb, #4295ce 22%, transparent);
+  --text-on-accent: #002b36;
+  --text-on-accent-inverted: #002b36;
+  --color-red: #c87877;
+  --color-orange: #e0702f;
+  --color-yellow: #b58900;
+  --color-green: #859900;
+  --color-blue: #4295ce;
+  --color-purple: #8a8ee0;
+  --color-pink: #e0609f;
+  --code-keyword: #8a8ee0;
+  --code-function: #4295ce;
+  --code-string: #859900;
+  --code-value: #e0702f;
+  --code-property: #b58900;
+  --code-tag: #c87877;
+}
+.theme-dark.mc-tokyo-night {
+  --mc-bg: #1a1b26;
+  --mc-surface: #222433;
+  --mc-code-bg: #1f2130;
+  --mc-border: #2f334d;
+  --mc-text: #c0caf5;
+  --mc-code-text: #c0caf5;
+  --mc-muted: #6f78a6;
+  --mc-dim: #9aa5ce;
+  --mc-green: #9ece6a;
+  --mc-amber: #e0af68;
+  --mc-red: #f7768e;
+  --mc-indigo: #7aa2f7;
+  --mc-violet: #bb9af7;
+  --mc-pink: #ff9ecf;
+  --mc-orange: #ff9e64;
+  --accent-h: 221;
+  --accent-s: 89%;
+  --accent-l: 72%;
+  --text-accent: #7aa2f7;
+  --text-accent-hover: color-mix(in srgb, #7aa2f7 80%, #c0caf5);
+  --interactive-accent: #7aa2f7;
+  --interactive-accent-hover: color-mix(in srgb, #7aa2f7 80%, #c0caf5);
+  --background-modifier-border-focus: #7aa2f7;
+  --background-modifier-border-hover: color-mix(in srgb, #2f334d 80%, #c0caf5);
+  --background-modifier-active-hover: color-mix(in srgb, #7aa2f7 12%, transparent);
+  --text-selection: color-mix(in srgb, #7aa2f7 22%, transparent);
+  --text-on-accent: #1a1b26;
+  --text-on-accent-inverted: #1a1b26;
+  --color-red: #f7768e;
+  --color-orange: #ff9e64;
+  --color-yellow: #e0af68;
+  --color-green: #9ece6a;
+  --color-blue: #7aa2f7;
+  --color-purple: #bb9af7;
+  --color-pink: #ff9ecf;
+  --code-keyword: #bb9af7;
+  --code-function: #7aa2f7;
+  --code-string: #9ece6a;
+  --code-value: #ff9e64;
+  --code-property: #e0af68;
+  --code-tag: #f7768e;
+}
+.theme-light.mc-catppuccin {
+  --mc-bg: #eff1f5;
+  --mc-surface: #e6e9ef;
+  --mc-code-bg: #e9ebf1;
+  --mc-border: #ccd0da;
+  --mc-text: #4c4f69;
+  --mc-code-text: #4c4f69;
+  --mc-muted: #8c8fa1;
+  --mc-dim: #5c5f77;
+  --mc-green: #46784a;
+  --mc-amber: #87684b;
+  --mc-red: #d20f39;
+  --mc-indigo: #2364e7;
+  --mc-violet: #8839ef;
+  --mc-pink: #835d8b;
+  --mc-orange: #a55a3a;
+  --accent-h: 220;
+  --accent-s: 80%;
+  --accent-l: 52%;
+  --text-accent: #2364e7;
+  --text-accent-hover: color-mix(in srgb, #2364e7 80%, #4c4f69);
+  --interactive-accent: #2364e7;
+  --interactive-accent-hover: color-mix(in srgb, #2364e7 80%, #4c4f69);
+  --background-modifier-border-focus: #2364e7;
+  --background-modifier-border-hover: color-mix(in srgb, #ccd0da 80%, #4c4f69);
+  --background-modifier-active-hover: color-mix(in srgb, #2364e7 12%, transparent);
+  --text-selection: color-mix(in srgb, #2364e7 22%, transparent);
+  --text-on-accent: #eff1f5;
+  --text-on-accent-inverted: #eff1f5;
+  --color-red: #d20f39;
+  --color-orange: #a55a3a;
+  --color-yellow: #87684b;
+  --color-green: #46784a;
+  --color-blue: #2364e7;
+  --color-purple: #8839ef;
+  --color-pink: #835d8b;
+  --code-keyword: #8839ef;
+  --code-function: #2364e7;
+  --code-string: #46784a;
+  --code-value: #a55a3a;
+  --code-property: #87684b;
+  --code-tag: #d20f39;
+  --background-modifier-form-field: color-mix(in srgb, #eff1f5 60%, white);
+}
+.theme-light.mc-gruvbox {
+  --mc-bg: #fbf1c7;
+  --mc-surface: #f2e5bc;
+  --mc-code-bg: #f4e8ba;
+  --mc-border: #d5c4a1;
+  --mc-text: #3c3836;
+  --mc-code-text: #3c3836;
+  --mc-muted: #8a7c6f;
+  --mc-dim: #665c54;
+  --mc-green: #736e12;
+  --mc-amber: #91631e;
+  --mc-red: #9d0006;
+  --mc-indigo: #076678;
+  --mc-violet: #8f3f71;
+  --mc-pink: #8f3f71;
+  --mc-orange: #af3a03;
+  --accent-h: 190;
+  --accent-s: 89%;
+  --accent-l: 25%;
+  --text-accent: #076678;
+  --text-accent-hover: color-mix(in srgb, #076678 80%, #3c3836);
+  --interactive-accent: #076678;
+  --interactive-accent-hover: color-mix(in srgb, #076678 80%, #3c3836);
+  --background-modifier-border-focus: #076678;
+  --background-modifier-border-hover: color-mix(in srgb, #d5c4a1 80%, #3c3836);
+  --background-modifier-active-hover: color-mix(in srgb, #076678 12%, transparent);
+  --text-selection: color-mix(in srgb, #076678 22%, transparent);
+  --text-on-accent: #fbf1c7;
+  --text-on-accent-inverted: #fbf1c7;
+  --color-red: #9d0006;
+  --color-orange: #af3a03;
+  --color-yellow: #91631e;
+  --color-green: #736e12;
+  --color-blue: #076678;
+  --color-purple: #8f3f71;
+  --color-pink: #8f3f71;
+  --code-keyword: #8f3f71;
+  --code-function: #076678;
+  --code-string: #736e12;
+  --code-value: #af3a03;
+  --code-property: #91631e;
+  --code-tag: #9d0006;
+  --background-modifier-form-field: color-mix(in srgb, #fbf1c7 60%, white);
+}
+.theme-light.mc-solarized {
+  --mc-bg: #fdf6e3;
+  --mc-surface: #eee8d5;
+  --mc-code-bg: #f3edda;
+  --mc-border: #ddd6c1;
+  --mc-text: #465a61;
+  --mc-code-text: #465a61;
+  --mc-muted: #839496;
+  --mc-dim: #586e75;
+  --mc-green: #627635;
+  --mc-amber: #786f35;
+  --mc-red: #cd3634;
+  --mc-indigo: #3377a5;
+  --mc-violet: #646cb0;
+  --mc-pink: #c53a7f;
+  --mc-orange: #be4c1e;
+  --accent-h: 204;
+  --accent-s: 53%;
+  --accent-l: 42%;
+  --text-accent: #3377a5;
+  --text-accent-hover: color-mix(in srgb, #3377a5 80%, #465a61);
+  --interactive-accent: #3377a5;
+  --interactive-accent-hover: color-mix(in srgb, #3377a5 80%, #465a61);
+  --background-modifier-border-focus: #3377a5;
+  --background-modifier-border-hover: color-mix(in srgb, #ddd6c1 80%, #465a61);
+  --background-modifier-active-hover: color-mix(in srgb, #3377a5 12%, transparent);
+  --text-selection: color-mix(in srgb, #3377a5 22%, transparent);
+  --text-on-accent: #fdf6e3;
+  --text-on-accent-inverted: #fdf6e3;
+  --color-red: #cd3634;
+  --color-orange: #be4c1e;
+  --color-yellow: #786f35;
+  --color-green: #627635;
+  --color-blue: #3377a5;
+  --color-purple: #646cb0;
+  --color-pink: #c53a7f;
+  --code-keyword: #646cb0;
+  --code-function: #3377a5;
+  --code-string: #627635;
+  --code-value: #be4c1e;
+  --code-property: #786f35;
+  --code-tag: #cd3634;
+  --background-modifier-form-field: color-mix(in srgb, #fdf6e3 60%, white);
 }
