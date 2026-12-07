@@ -3,6 +3,27 @@
    desaturated accents (all >= 5:1), SF Pro / system UI + JetBrains Mono, terminal-style callouts.
    https://missionctl.sh · MIT License · (c) 2026 Gerwin Weiher */
 
+/* @settings
+name: missionctl
+id: missionctl-theme
+settings:
+  - id: mc-palette
+    title: Farbschema (dunkel)
+    title.en: Colour scheme (dark)
+    type: class-select
+    allowEmpty: false
+    default: mc-graphite
+    options:
+      - label: Graphite
+        value: mc-graphite
+      - label: Nord
+        value: mc-nord
+      - label: Dracula
+        value: mc-dracula
+      - label: Gruvbox
+        value: mc-gruvbox
+*/
+
 body {
   --font-text-theme: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
   --font-interface-theme: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
@@ -228,3 +249,83 @@ body {
 .callout[data-callout="task"] .callout-title-inner::before { content: "[ ] "; }
 .callout[data-callout="warning"] .callout-title-inner::before,
 .callout[data-callout="danger"] .callout-title-inner::before { content: "! "; }
+
+/* ---------- Farbschemen (dunkel), wählbar über Style Settings / Style Manager ---------- */
+.theme-dark.mc-nord {
+  --mc-bg: #2e3440;
+  --mc-surface: #353c4a;
+  --mc-code-bg: #323846;
+  --mc-border: #434c5e;
+  --mc-text: #d8dee9;
+  --mc-code-text: #cdd4e0;
+  --mc-muted: #8892a6;
+  --mc-dim: #a9b3c6;
+  --mc-green: #a3be8c;
+  --mc-green-hover: #b5cfa0;
+  --mc-amber: #ebcb8b;
+  --mc-red: #e0929a;
+  --mc-indigo: #8fafd4;
+  --mc-violet: #c4a1bd;
+  --mc-pink: #d19cc0;
+  --mc-orange: #dc9a85;
+  --accent-h: 92;
+  --accent-s: 28%;
+  --accent-l: 65%;
+  --text-on-accent: var(--mc-bg);
+  --text-on-accent-inverted: var(--mc-bg);
+  --text-selection: color-mix(in srgb, var(--mc-green) 22%, transparent);
+  --background-modifier-active-hover: color-mix(in srgb, var(--mc-green) 12%, transparent);
+  --background-modifier-border-hover: color-mix(in srgb, var(--mc-border) 80%, var(--mc-text));
+}
+.theme-dark.mc-dracula {
+  --mc-bg: #282a36;
+  --mc-surface: #2f3140;
+  --mc-code-bg: #2c2e3b;
+  --mc-border: #44475a;
+  --mc-text: #e6e6e0;
+  --mc-code-text: #d5d6d0;
+  --mc-muted: #8289ad;
+  --mc-dim: #a7abc4;
+  --mc-green: #5fe07f;
+  --mc-green-hover: #7aee96;
+  --mc-amber: #e9ee8a;
+  --mc-red: #ff7b7b;
+  --mc-indigo: #8be9fd;
+  --mc-violet: #bd9ffa;
+  --mc-pink: #ff8ccc;
+  --mc-orange: #ffb86c;
+  --accent-h: 135;
+  --accent-s: 68%;
+  --accent-l: 63%;
+  --text-on-accent: var(--mc-bg);
+  --text-on-accent-inverted: var(--mc-bg);
+  --text-selection: color-mix(in srgb, var(--mc-green) 22%, transparent);
+  --background-modifier-active-hover: color-mix(in srgb, var(--mc-green) 12%, transparent);
+  --background-modifier-border-hover: color-mix(in srgb, var(--mc-border) 80%, var(--mc-text));
+}
+.theme-dark.mc-gruvbox {
+  --mc-bg: #282828;
+  --mc-surface: #32302f;
+  --mc-code-bg: #2e2c2b;
+  --mc-border: #45403d;
+  --mc-text: #ddc7a1;
+  --mc-code-text: #d4be98;
+  --mc-muted: #928374;
+  --mc-dim: #b0a08c;
+  --mc-green: #a9b665;
+  --mc-green-hover: #bdc97a;
+  --mc-amber: #e3ac4e;
+  --mc-red: #f2857c;
+  --mc-indigo: #8fb3a8;
+  --mc-violet: #d3869b;
+  --mc-pink: #e09ab0;
+  --mc-orange: #e78a4e;
+  --accent-h: 69;
+  --accent-s: 35%;
+  --accent-l: 56%;
+  --text-on-accent: var(--mc-bg);
+  --text-on-accent-inverted: var(--mc-bg);
+  --text-selection: color-mix(in srgb, var(--mc-green) 22%, transparent);
+  --background-modifier-active-hover: color-mix(in srgb, var(--mc-green) 12%, transparent);
+  --background-modifier-border-hover: color-mix(in srgb, var(--mc-border) 80%, var(--mc-text));
+}
