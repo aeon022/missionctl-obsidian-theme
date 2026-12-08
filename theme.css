@@ -2295,14 +2295,14 @@ body {
   --background-modifier-form-field: color-mix(in srgb, #faf3f2 60%, white);
 }
 .theme-dark.mc-signal {
-  --mc-bg: #1b1d1f;
-  --mc-surface: #151719;
-  --mc-code-bg: #24272a;
-  --mc-border: #33373b;
-  --mc-text: #d9dcdd;
-  --mc-code-text: #d9dcdd;
-  --mc-muted: #8b9195;
-  --mc-dim: #a5abaf;
+  --mc-bg: #26292c;
+  --mc-surface: #212427;
+  --mc-code-bg: #2f3337;
+  --mc-border: #40454a;
+  --mc-text: #dcdfe0;
+  --mc-code-text: #dcdfe0;
+  --mc-muted: #969ca0;
+  --mc-dim: #adb3b6;
   --mc-green: #8fd47c;
   --mc-amber: #ff9a3d;
   --mc-red: #ff6b5e;
@@ -2314,15 +2314,15 @@ body {
   --accent-s: 100%;
   --accent-l: 55%;
   --text-accent: #ffc919;
-  --text-accent-hover: color-mix(in srgb, #ffc919 80%, #d9dcdd);
+  --text-accent-hover: color-mix(in srgb, #ffc919 80%, #dcdfe0);
   --interactive-accent: #ffc919;
-  --interactive-accent-hover: color-mix(in srgb, #ffc919 80%, #d9dcdd);
+  --interactive-accent-hover: color-mix(in srgb, #ffc919 80%, #dcdfe0);
   --background-modifier-border-focus: #ffc919;
-  --background-modifier-border-hover: color-mix(in srgb, #33373b 80%, #d9dcdd);
+  --background-modifier-border-hover: color-mix(in srgb, #40454a 80%, #dcdfe0);
   --background-modifier-active-hover: color-mix(in srgb, #ffc919 12%, transparent);
   --text-selection: color-mix(in srgb, #ffc919 22%, transparent);
-  --text-on-accent: #1b1d1f;
-  --text-on-accent-inverted: #1b1d1f;
+  --text-on-accent: #26292c;
+  --text-on-accent-inverted: #26292c;
   --color-red: #ff6b5e;
   --color-orange: #ff9a3d;
   --color-yellow: #ff9a3d;
