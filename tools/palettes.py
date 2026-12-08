@@ -61,6 +61,14 @@ BASE = {
     ("light", "sakura"): "faf3f2 f3e8e8 f0e3e4 e4d1d3 3d3036 8c7a80 66545b 6d4a82 9c3f62 9c5230",
     ("dark", "signal"): "26292c 212427 2f3337 40454a dcdfe0 969ca0 adb3b6 b3a6d9 d99bb8 ff9a3d",
     ("light", "signal"): "f6f6f4 eaebe8 ecedea d6d8d4 24272a 62686b 4c5255 5c4a8a 8f3a66 a54a00",
+    ("dark", "phosphor"): "040b06 0a160d 08120a 17331f 7dfc9a 3f7a4e 4a9b60 8affc1 b8ff6a e8c45a 39ff6a 39ff6a ff6e5a d9f75c",
+    ("light", "phosphor"): "eef6e8 e2eedb e6f0df c9dcc0 17361f 7a927c 4d6b52 2f6b52 7a5a3a 8a5a00 1c7a34 1c7a34 a83a2a 6e6a00",
+    ("dark", "blueprint"): "0d2b4e 12355e 103058 2a5585 e6f0fb 7596bc 9bb8d8 c9b8ff ffb3d9 ffb877 7fd4ff 9fe6b0 ff8f8f ffe08a",
+    ("light", "blueprint"): "f4f8fd e8f0fa ebf2fb c3d6ec 123a66 7b94b3 4a6a90 5b44a8 9a3a78 a05000 0b5cad 1d7048 b32d3a 8a6000",
+    ("dark", "redshift"): "120a08 1c100d 180e0b 3a211a d9a28a 7a5448 9a6b5a d9788a e8808a e8703d ff8a4c c9a05a ff5a4a e8a33d",
+    ("light", "redshift"): "faf1e6 f3e4d3 f5e9da e2cbb4 4a2a1c a08272 82604e 8f3550 a8384a a84a00 b4491a 6e6212 a82a1c 8a5200",
+    ("dark", "abyss"): "02141c 072029 051a23 12404d c3e8ea 55808a 6f9fa8 d58cff ff8fd0 ffa06b 2ee6c8 6fe39a ff6b8b f2d57a",
+    ("light", "abyss"): "eef8f8 e0f1f1 e4f3f3 bcdcdd 07323c 6f949a 4a737a 7a38b0 a8327a a85010 00796b 1f7a45 b52a4e 7d5f00",
 }
 LABELS = {"github": "GitHub", "rose-pine": "Rosé Pine"}
 

@@ -31,6 +31,10 @@ A calm, terminal-inspired theme based on the palette of [missionctl.sh](https://
 
 | Scheme | Character | Good for |
 |---|---|---|
+| Blueprint | white lines on drafting blue | planning, diagrams, structure |
+| Redshift | warm tones only, no blue | late-night writing |
+| Abyss | deep sea with bioluminescent accents | long dark sessions |
+| Phosphor | green CRT monitor | terminal mood, code |
 | Ai | indigo, cool white | study, research, structure |
 | Signal | anthracite and signal yellow, technical mono face | focused work, dashboard |
 | Space | calm night blue (Orbiter) | planning, dashboard |
@@ -114,6 +118,10 @@ Auswahl im Plugin *Style Settings* oder *Style Manager* unter *missionctl → Fa
 
 | Schema | Charakter | Gut für |
 |---|---|---|
+| Blueprint | weiße Linien auf Blaupausenblau | Planung, Skizzen, Struktur |
+| Redshift | nur warme Töne, kein Blau | Schreiben spät am Abend |
+| Abyss | Tiefsee mit Leuchtfarben | lange Abende im Dunkelmodus |
+| Phosphor | grüner Röhrenmonitor | Terminal-Gefühl, Code |
 | Ai | Indigo, kühles Weiß | Studium, Recherche, Struktur |
 | Signal | Anthrazit und Signalgelb, technische Monoschrift | konzentriertes Arbeiten, Dashboard |
 | Space | ruhiges Nachtblau (Orbiter) | Planung, Dashboard |
