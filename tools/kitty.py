@@ -60,5 +60,5 @@ names = sorted({n for _, n in P["BASE"]} | set(EXTRA))
 for n in names:
     for mode in ("dark", "light"):
         (OUT / f"{n}-{mode}.conf").write_text(kitty(n, mode))
-    (OUT / f"{n}-font.conf").write_text(f'font_family family="{FONTS.get(n, "GeistMono")} Nerd Font Mono"\n')
+    (OUT / f"{n}-font.conf").write_text(f'font_family family="{FONTS.get(n, "GeistMono")} Nerd Font Mono"{" style=Medium" if n == "signal" else ""}\n')
 print(len(names), "themes written to", OUT)
