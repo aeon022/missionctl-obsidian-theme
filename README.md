@@ -11,6 +11,56 @@ A calm, terminal-inspired theme based on the palette of [missionctl.sh](https://
 - **Typography:** your system UI font (SF Pro on macOS) for text, JetBrains Mono for headings, code, tabs and the status bar. No web fonts are loaded.
 - **Terminal touches:** `>` before H1, `#` before H2, accent cursor, terminal-style callouts (`$ note`, `[ ] todo`, `! warning`), images slightly dimmed at night.
 
+## Colour schemes
+
+24 schemes, each light and dark, so automatic light/dark keeps your choice. Pick one with the *Style Settings* (or *Style Manager*) plugin under *missionctl → Colour scheme*; without it you get Graphite. The same schemes exist in the missionctl terminal apps (key **T**; Graphite is Obsidian only).
+
+**Writing**
+
+| Scheme | Character | Good for |
+|---|---|---|
+| Washi | warm paper, ink, indigo | long-form writing, thesis |
+| Matcha | pale tea green, moss | long evenings, tired eyes |
+| Sakura | rose grey, warm | journal, personal notes |
+| Graphite | default: soft grey, mint | everyday all-rounder |
+| Everforest | soft forest green | long reading and writing |
+| Rosé Pine | plum and rose | calm evening writing |
+| Zen | grey with dusty rose | distraction-free work |
+
+**Work and reading**
+
+| Scheme | Character | Good for |
+|---|---|---|
+| Ai | indigo, cool white | study, research, structure |
+| Space | calm night blue (Orbiter) | planning, dashboard |
+| GitHub | crisp, high contrast | docs, code, bright office |
+| Paper | pure black and white | print preview, projector, sunlight |
+| Solarized | beige or teal, low contrast | relaxed reading |
+| Gruvbox | warm, earthy | evening work, code |
+| Nord | cool blue grey | matter-of-fact work |
+
+**Code and terminal**
+
+| Scheme | Character | Good for |
+|---|---|---|
+| Catppuccin | pastels | code, colourful yet soft syntax |
+| Tokyo Night | deep blue, violet | coding at night |
+| One Dark | the Atom classic | coding |
+| Dracula | bold violet and pink | code, clear distinction |
+| Kanagawa | Japanese woodblock | mixed code and prose |
+| Ayu | very dark or very light | code, clear accents |
+| Amber | amber terminal | at night, retro feel |
+
+**Show-off**
+
+| Scheme | Character | Good for |
+|---|---|---|
+| Neon | cyan and magenta on black | demos, short sessions |
+| Synthwave | 80s violet, pink, teal | fun, presentations |
+| Hologram | icy spaceship HUD | dashboard, monitoring |
+
+For many hours of text, prefer the first group.
+
 ## Palette
 
 | Role | Dark „Graphite“ | Light „Fog“ |
@@ -42,6 +92,54 @@ The [missionctl](https://missionctl.sh) command-line suite (tasks, calendar, mai
 ## Deutsch
 
 Ruhiges Terminal-Theme nach der Palette von missionctl.sh, für lange Schreibsitzungen gedämpft: kein Reinschwarz, kein Reinweiß, Textkontrast ~10:1 bzw. ~11:1, entsättigte Akzente, Systemschrift + JetBrains Mono, Callouts im Terminal-Stil. Installation: Ordner `missionctl` mit `theme.css` und `manifest.json` nach `<Vault>/.obsidian/themes/` kopieren.
+
+### Welches Schema wofür
+
+Auswahl im Plugin *Style Settings* oder *Style Manager* unter *missionctl → Farbschema*. Jedes Schema gibt es hell und dunkel.
+
+**Zum Schreiben**
+
+| Schema | Charakter | Gut für |
+|---|---|---|
+| Washi | warmes Papier, Tusche, Indigo | lange Texte, Masterarbeit |
+| Matcha | blasses Teegrün, Moos | lange Abende, müde Augen |
+| Sakura | Rosé-Grau, warm | Tagebuch, persönliche Notizen |
+| Graphite | Standard: gedämpftes Grau, Mint | Alltag, Allrounder |
+| Everforest | Waldgrün, weich | lange Lese- und Schreibphasen |
+| Rosé Pine | Pflaume und Rosé | ruhiges Schreiben am Abend |
+| Zen | Grau mit Altrosa | ohne Ablenkung arbeiten |
+
+**Arbeiten und Lesen**
+
+| Schema | Charakter | Gut für |
+|---|---|---|
+| Ai | Indigo, kühles Weiß | Studium, Recherche, Struktur |
+| Space | ruhiges Nachtblau (Orbiter) | Planung, Dashboard |
+| GitHub | klar, hoher Kontrast | Doku, Code, helles Büro |
+| Paper | reines Schwarz-Weiß | Druckansicht, Beamer, Sonnenlicht |
+| Solarized | Beige bzw. Petrol, wenig Kontrast | entspanntes Lesen |
+| Gruvbox | warm, erdig | Abendarbeit, Code |
+| Nord | kühles Blaugrau | nüchterne Arbeit |
+
+**Code und Terminal**
+
+| Schema | Charakter | Gut für |
+|---|---|---|
+| Catppuccin | Pastell | Code, bunte aber weiche Syntax |
+| Tokyo Night | tiefes Blau, Violett | Programmieren am Abend |
+| One Dark | Atom-Klassiker | Programmieren |
+| Dracula | Violett und Pink, kräftig | Code, gute Unterscheidbarkeit |
+| Kanagawa | japanischer Holzschnitt | Code und Text gemischt |
+| Ayu | sehr dunkel bzw. sehr hell | Code, klare Akzente |
+| Amber | Bernstein-Terminal | nachts, Retro-Gefühl |
+
+**Zum Angeben**
+
+| Schema | Charakter | Gut für |
+|---|---|---|
+| Neon | Cyan und Magenta auf Schwarz | Demos, kurze Sessions |
+| Synthwave | 80er: Violett, Pink, Türkis | Spaß, Präsentationen |
+| Hologram | Raumschiff-Anzeige in Eisblau | Dashboard, Monitoring |
 
 ## License
 
