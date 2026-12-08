@@ -40,20 +40,34 @@ def kitty(name, mode):
     p = palette(name, mode)
     bg, text = p["bg"], p["text"]
     ink = {k: readable(p[k], bg, text) for k in ("accent", "red", "green", "yellow", "magenta", "cyan")}
-    muted = readable(p["muted"], bg, text, 3)   # hint grey: same as Obsidian unless nearly invisible
+    dim = readable(p["muted"], bg, text)
+    # The missionctl "terminal" preset (and most TUIs) expect the usual ANSI roles:
+    #   dark:  0 = near black, 7 = light grey text, 8 = dark grey (selected row), 15 = near white
+    #   light: 0 = ink (selected row text), 7 = pale grey (selected row), 8 = grey text, 15 = near white
     fill = {"dark": "#ffc919", "light": "#f2c200"}[mode] if name == "signal" else p["accent"]   # as in signal.css
     on = max(("#161718", "#ffffff"), key=lambda c: contrast(c, fill))
-    normal = [p["border"], ink["red"], ink["green"], ink["yellow"], ink["accent"], ink["magenta"], ink["cyan"], muted]
-    far = "#ffffff" if mode == "dark" else "#000000"
-    bright = [muted] + [mix(c, far, 0.15) for c in normal[1:7]] + [text]
+    hues = [ink[k] for k in ("red", "green", "yellow", "accent", "magenta", "cyan")]
+    if mode == "dark":
+        # as visible as possible (2.2:1 against the background) while the grey date on it stays readable
+        greys = [mix(bg, text, i / 100) for i in range(10, 101)]
+        grey = [g for g in greys if contrast(g, bg) <= 2.2 and contrast(dim, g) >= 2.5][-1]
+        white = mix(text, "#ffffff", 0.7)
+        ansi = [mix(bg, "#000000", 0.35), *hues, dim, grey, *(mix(c, "#ffffff", 0.15) for c in hues), white]
+        row_fg, row_bg, row_dim = white, grey, dim
+    else:
+        pale = mix(bg, text, 0.14)
+        ink0 = mix(text, "#000000", 0.25)   # soft schemes have grey body text
+        ansi = [ink0, *hues, pale, dim, *(mix(c, "#000000", 0.12) for c in hues), mix(bg, "#ffffff", 0.6)]
+        row_fg, row_bg, row_dim = ink0, pale, dim
+    assert contrast(row_fg, row_bg) >= 4.5 and contrast(row_dim, row_bg) >= 2.5, (name, mode, "selected row", contrast(row_fg, row_bg), contrast(row_dim, row_bg))
     keys = dict(background=bg, foreground=text, selection_background=fill, selection_foreground=on, cursor=ink["accent"],
                 cursor_text_color=bg, url_color=ink["cyan"], active_border_color=fill, inactive_border_color=p["border"],
                 bell_border_color=ink["yellow"], active_tab_background=fill, active_tab_foreground=on,
-                inactive_tab_background=p["surface"], inactive_tab_foreground=muted, tab_bar_background=p["surface"])
+                inactive_tab_background=p["surface"], inactive_tab_foreground=dim, tab_bar_background=p["surface"])
     assert contrast(text, bg) >= 4.5 and contrast(on, fill) >= 3, (name, mode, contrast(text, bg), contrast(on, fill))
     return (f"# vim:ft=kitty\n## name: {name} {mode} (generiert: missionctl-obsidian/theme/tools/kitty.py)\n\n"
             + "".join(f"{k:<24} {v}\n" for k, v in keys.items())
-            + "".join(f"color{i:<19} {v}\n" for i, v in enumerate(normal + bright)))
+            + "".join(f"color{i:<19} {v}\n" for i, v in enumerate(ansi)))
 
 
 names = sorted({n for _, n in P["BASE"]} | set(EXTRA))
