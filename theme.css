@@ -50,6 +50,8 @@ settings:
         value: mc-rose-pine
       - label: Sakura
         value: mc-sakura
+      - label: Signal
+        value: mc-signal
       - label: Solarized
         value: mc-solarized
       - label: Space
@@ -2292,3 +2294,116 @@ body {
   --code-tag: #b03844;
   --background-modifier-form-field: color-mix(in srgb, #faf3f2 60%, white);
 }
+.theme-dark.mc-signal {
+  --mc-bg: #1b1d1f;
+  --mc-surface: #151719;
+  --mc-code-bg: #24272a;
+  --mc-border: #33373b;
+  --mc-text: #d9dcdd;
+  --mc-code-text: #d9dcdd;
+  --mc-muted: #8b9195;
+  --mc-dim: #a5abaf;
+  --mc-green: #8fd47c;
+  --mc-amber: #ff9a3d;
+  --mc-red: #ff6b5e;
+  --mc-indigo: #ffc919;
+  --mc-violet: #b3a6d9;
+  --mc-pink: #d99bb8;
+  --mc-orange: #ff9a3d;
+  --accent-h: 46;
+  --accent-s: 100%;
+  --accent-l: 55%;
+  --text-accent: #ffc919;
+  --text-accent-hover: color-mix(in srgb, #ffc919 80%, #d9dcdd);
+  --interactive-accent: #ffc919;
+  --interactive-accent-hover: color-mix(in srgb, #ffc919 80%, #d9dcdd);
+  --background-modifier-border-focus: #ffc919;
+  --background-modifier-border-hover: color-mix(in srgb, #33373b 80%, #d9dcdd);
+  --background-modifier-active-hover: color-mix(in srgb, #ffc919 12%, transparent);
+  --text-selection: color-mix(in srgb, #ffc919 22%, transparent);
+  --text-on-accent: #1b1d1f;
+  --text-on-accent-inverted: #1b1d1f;
+  --color-red: #ff6b5e;
+  --color-orange: #ff9a3d;
+  --color-yellow: #ff9a3d;
+  --color-green: #8fd47c;
+  --color-blue: #ffc919;
+  --color-purple: #b3a6d9;
+  --color-pink: #d99bb8;
+  --code-keyword: #b3a6d9;
+  --code-function: #ffc919;
+  --code-string: #8fd47c;
+  --code-value: #ff9a3d;
+  --code-property: #ff9a3d;
+  --code-tag: #ff6b5e;
+}
+.theme-light.mc-signal {
+  --mc-bg: #f6f6f4;
+  --mc-surface: #eaebe8;
+  --mc-code-bg: #ecedea;
+  --mc-border: #d6d8d4;
+  --mc-text: #24272a;
+  --mc-code-text: #24272a;
+  --mc-muted: #62686b;
+  --mc-dim: #4c5255;
+  --mc-green: #2f6f2a;
+  --mc-amber: #a54a00;
+  --mc-red: #b3261e;
+  --mc-indigo: #7d5d00;
+  --mc-violet: #5c4a8a;
+  --mc-pink: #8f3a66;
+  --mc-orange: #a54a00;
+  --accent-h: 45;
+  --accent-s: 100%;
+  --accent-l: 25%;
+  --text-accent: #7d5d00;
+  --text-accent-hover: color-mix(in srgb, #7d5d00 80%, #24272a);
+  --interactive-accent: #7d5d00;
+  --interactive-accent-hover: color-mix(in srgb, #7d5d00 80%, #24272a);
+  --background-modifier-border-focus: #7d5d00;
+  --background-modifier-border-hover: color-mix(in srgb, #d6d8d4 80%, #24272a);
+  --background-modifier-active-hover: color-mix(in srgb, #7d5d00 12%, transparent);
+  --text-selection: color-mix(in srgb, #7d5d00 22%, transparent);
+  --text-on-accent: #f6f6f4;
+  --text-on-accent-inverted: #f6f6f4;
+  --color-red: #b3261e;
+  --color-orange: #a54a00;
+  --color-yellow: #a54a00;
+  --color-green: #2f6f2a;
+  --color-blue: #7d5d00;
+  --color-purple: #5c4a8a;
+  --color-pink: #8f3a66;
+  --code-keyword: #5c4a8a;
+  --code-function: #7d5d00;
+  --code-string: #2f6f2a;
+  --code-value: #a54a00;
+  --code-property: #a54a00;
+  --code-tag: #b3261e;
+  --background-modifier-form-field: color-mix(in srgb, #f6f6f4 60%, white);
+}
+/* Signal: anthracite and signal yellow. Beyond colours: technical mono face, yellow only for what matters. */
+body.mc-signal {
+  --font-text-theme: "Geist Mono", "GeistMono Nerd Font", "GeistMono NF", "JetBrains Mono", Menlo, monospace;
+  --font-interface-theme: var(--font-text-theme);
+  --font-monospace-theme: var(--font-text-theme);
+}
+/* yellow is a surface in both modes; on light, yellow *text* is the darker --text-accent */
+.theme-dark.mc-signal { --mc-signal: #ffc919; --interactive-accent: #ffc919; --interactive-accent-hover: #ffd44d; --text-on-accent: #161718; --color-blue: #8fb3cc; }
+.theme-light.mc-signal { --mc-signal: #f2c200; --interactive-accent: #f2c200; --interactive-accent-hover: #ffd11a; --text-on-accent: #1b1d1f; --text-on-accent-inverted: #1b1d1f; --color-blue: #35607e; }
+.mc-signal .tree-item-self.is-active, .mc-signal .nav-file-title.is-active {
+  background: color-mix(in srgb, var(--mc-signal) 13%, transparent); color: var(--text-normal);
+  box-shadow: inset 3px 0 var(--mc-signal); border-radius: 0 var(--radius-s) var(--radius-s) 0;
+}
+.mc-signal .mod-root .workspace-tab-header.is-active { box-shadow: inset 0 2px var(--mc-signal); }
+/* dashboard of the missionctl plugin */
+.mc-signal .mc-dash .mc-section { --mc-hue: var(--text-faint); }
+.mc-signal .mc-dash .mc-s-tasks { --mc-hue: var(--text-accent); }
+.mc-signal .mc-dash .mc-head { position: relative; letter-spacing: .12em; border-bottom: 1px solid var(--background-modifier-border); }
+.mc-signal .mc-dash .mc-head::after { content: ""; position: absolute; left: 0; bottom: -1px; width: 28px; height: 2px; background: var(--mc-hue); }
+.mc-signal .mc-dash .mc-s-tasks .mc-head::after { width: 56px; background: var(--mc-signal); }
+.mc-signal .mc-dash button { background: transparent; box-shadow: none; border: 1px solid var(--background-modifier-border); }
+.mc-signal .mc-dash button:hover { border-color: var(--text-muted); }
+.mc-signal .mc-dash button.mc-play, .mc-signal .mc-dash button.mc-more { border: 0; }
+.mc-signal .mc-dash button.mc-primary { background: var(--mc-signal); border-color: var(--mc-signal); color: var(--text-on-accent); font-weight: 700; }
+.mc-signal .mc-dash .mc-bar { display: none; }
+.mc-signal .mc-dash .mc-segs { display: inline-flex; }

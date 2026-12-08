@@ -59,6 +59,8 @@ BASE = {
     ("light", "ai"): "f3f6f8 e8eef3 e3ebf1 ccd9e4 1f2f45 6d8096 465a73 54468a 93436c 9a5020",
     ("dark", "sakura"): "201a1e 2a2227 261f23 3f333a ddcfd4 8f7f86 ad9da4 bda0cc e2a0b4 d59a78",
     ("light", "sakura"): "faf3f2 f3e8e8 f0e3e4 e4d1d3 3d3036 8c7a80 66545b 6d4a82 9c3f62 9c5230",
+    ("dark", "signal"): "1b1d1f 151719 24272a 33373b d9dcdd 8b9195 a5abaf b3a6d9 d99bb8 ff9a3d",
+    ("light", "signal"): "f6f6f4 eaebe8 ecedea d6d8d4 24272a 62686b 4c5255 5c4a8a 8f3a66 a54a00",
 }
 LABELS = {"github": "GitHub", "rose-pine": "Rosé Pine"}
 
@@ -128,6 +130,7 @@ def block(mode, name, base):
 css = (HERE / "theme.css").read_text()
 cut = min(i for i in (css.find(START), css.find("\n/* ---------- Farbschemen (dunkel)")) if i >= 0)
 css = css[:cut].rstrip() + "\n" + START + "".join(block(m, n, b) for (m, n), b in BASE.items())
+css += (HERE / "tools/signal.css").read_text()
 names = ["Graphite"] + sorted({n for _, n in BASE})
 options = "".join(f"      - label: {LABELS.get(n, n.replace('-', ' ').title())}\n        value: mc-{n.lower()}\n" for n in names)
 css = re.sub(r"(    options:\n)(?:      .*\n|        .*\n)+(\*/)", lambda m: m[1] + options + m[2], css)

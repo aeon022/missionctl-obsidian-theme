@@ -13,7 +13,7 @@ A calm, terminal-inspired theme based on the palette of [missionctl.sh](https://
 
 ## Colour schemes
 
-24 schemes, each light and dark, so automatic light/dark keeps your choice. Pick one with the *Style Settings* (or *Style Manager*) plugin under *missionctl → Colour scheme*; without it you get Graphite. The same schemes exist in the missionctl terminal apps (key **T**; Graphite is Obsidian only).
+25 schemes, each light and dark, so automatic light/dark keeps your choice. Pick one with the *Style Settings* (or *Style Manager*) plugin under *missionctl → Colour scheme*; without it you get Graphite. The same schemes exist in the missionctl terminal apps (key **T**; Graphite is Obsidian only).
 
 **Writing**
 
@@ -32,6 +32,7 @@ A calm, terminal-inspired theme based on the palette of [missionctl.sh](https://
 | Scheme | Character | Good for |
 |---|---|---|
 | Ai | indigo, cool white | study, research, structure |
+| Signal | anthracite and signal yellow, technical mono face | focused work, dashboard |
 | Space | calm night blue (Orbiter) | planning, dashboard |
 | GitHub | crisp, high contrast | docs, code, bright office |
 | Paper | pure black and white | print preview, projector, sunlight |
@@ -114,6 +115,7 @@ Auswahl im Plugin *Style Settings* oder *Style Manager* unter *missionctl → Fa
 | Schema | Charakter | Gut für |
 |---|---|---|
 | Ai | Indigo, kühles Weiß | Studium, Recherche, Struktur |
+| Signal | Anthrazit und Signalgelb, technische Monoschrift | konzentriertes Arbeiten, Dashboard |
 | Space | ruhiges Nachtblau (Orbiter) | Planung, Dashboard |
 | GitHub | klar, hoher Kontrast | Doku, Code, helles Büro |
 | Paper | reines Schwarz-Weiß | Druckansicht, Beamer, Sonnenlicht |
