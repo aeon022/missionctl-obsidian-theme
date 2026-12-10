@@ -72,6 +72,12 @@ settings:
         value: mc-washi
       - label: Zen
         value: mc-zen
+      - label: Zen · Fuyu (winter)
+        value: mc-zen-fuyu
+      - label: Zen · Haru (spring)
+        value: mc-zen-haru
+      - label: Zen · Natsu (summer)
+        value: mc-zen-natsu
 */
 
 body {
@@ -2649,6 +2655,267 @@ body {
   --code-property: #7d5f00;
   --code-tag: #b52a4e;
   --background-modifier-form-field: color-mix(in srgb, #eef8f8 60%, white);
+}
+.theme-dark.mc-zen-fuyu {
+  --mc-bg: #1b1814;
+  --mc-surface: #221e19;
+  --mc-code-bg: #322c25;
+  --mc-border: #3a332a;
+  --mc-text: #ddd3c1;
+  --mc-code-text: #ddd3c1;
+  --mc-muted: #a59e8a;
+  --mc-dim: #c2b9a6;
+  --mc-green: #a9b98a;
+  --mc-amber: #d4b06c;
+  --mc-red: #dd8c78;
+  --mc-indigo: #a4b2bf;
+  --mc-violet: #d89a9a;
+  --mc-pink: #d89a9a;
+  --mc-orange: #a4b2bf;
+  --accent-h: 209;
+  --accent-s: 17%;
+  --accent-l: 70%;
+  --text-accent: #a4b2bf;
+  --text-accent-hover: color-mix(in srgb, #a4b2bf 80%, #ddd3c1);
+  --interactive-accent: #a4b2bf;
+  --interactive-accent-hover: color-mix(in srgb, #a4b2bf 80%, #ddd3c1);
+  --background-modifier-border-focus: #a4b2bf;
+  --background-modifier-border-hover: color-mix(in srgb, #3a332a 80%, #ddd3c1);
+  --background-modifier-active-hover: color-mix(in srgb, #a4b2bf 12%, transparent);
+  --text-selection: color-mix(in srgb, #a4b2bf 22%, transparent);
+  --text-on-accent: #1b1814;
+  --text-on-accent-inverted: #1b1814;
+  --color-red: #dd8c78;
+  --color-orange: #a4b2bf;
+  --color-yellow: #d4b06c;
+  --color-green: #a9b98a;
+  --color-blue: #a4b2bf;
+  --color-purple: #d89a9a;
+  --color-pink: #d89a9a;
+  --code-keyword: #d89a9a;
+  --code-function: #a4b2bf;
+  --code-string: #a9b98a;
+  --code-value: #a4b2bf;
+  --code-property: #d4b06c;
+  --code-tag: #dd8c78;
+}
+.theme-light.mc-zen-fuyu {
+  --mc-bg: #f1ebe0;
+  --mc-surface: #e8e0d1;
+  --mc-code-bg: #e6ddce;
+  --mc-border: #d6cab6;
+  --mc-text: #3b322a;
+  --mc-code-text: #3b322a;
+  --mc-muted: #625d4f;
+  --mc-dim: #4d463b;
+  --mc-green: #56663a;
+  --mc-amber: #765819;
+  --mc-red: #953a2a;
+  --mc-indigo: #4a5a68;
+  --mc-violet: #8a3a40;
+  --mc-pink: #8a3a40;
+  --mc-orange: #4a5a68;
+  --accent-h: 208;
+  --accent-s: 17%;
+  --accent-l: 35%;
+  --text-accent: #4a5a68;
+  --text-accent-hover: color-mix(in srgb, #4a5a68 80%, #3b322a);
+  --interactive-accent: #4a5a68;
+  --interactive-accent-hover: color-mix(in srgb, #4a5a68 80%, #3b322a);
+  --background-modifier-border-focus: #4a5a68;
+  --background-modifier-border-hover: color-mix(in srgb, #d6cab6 80%, #3b322a);
+  --background-modifier-active-hover: color-mix(in srgb, #4a5a68 12%, transparent);
+  --text-selection: color-mix(in srgb, #4a5a68 22%, transparent);
+  --text-on-accent: #f1ebe0;
+  --text-on-accent-inverted: #f1ebe0;
+  --color-red: #953a2a;
+  --color-orange: #4a5a68;
+  --color-yellow: #765819;
+  --color-green: #56663a;
+  --color-blue: #4a5a68;
+  --color-purple: #8a3a40;
+  --color-pink: #8a3a40;
+  --code-keyword: #8a3a40;
+  --code-function: #4a5a68;
+  --code-string: #56663a;
+  --code-value: #4a5a68;
+  --code-property: #765819;
+  --code-tag: #953a2a;
+  --background-modifier-form-field: color-mix(in srgb, #f1ebe0 60%, white);
+}
+.theme-dark.mc-zen-haru {
+  --mc-bg: #1b1814;
+  --mc-surface: #221e19;
+  --mc-code-bg: #322c25;
+  --mc-border: #3a332a;
+  --mc-text: #ddd3c1;
+  --mc-code-text: #ddd3c1;
+  --mc-muted: #a59e8a;
+  --mc-dim: #c2b9a6;
+  --mc-green: #a9b98a;
+  --mc-amber: #d4b06c;
+  --mc-red: #dd8c78;
+  --mc-indigo: #d8a0ac;
+  --mc-violet: #b8a8d4;
+  --mc-pink: #b8a8d4;
+  --mc-orange: #d8a0ac;
+  --accent-h: 347;
+  --accent-s: 42%;
+  --accent-l: 74%;
+  --text-accent: #d8a0ac;
+  --text-accent-hover: color-mix(in srgb, #d8a0ac 80%, #ddd3c1);
+  --interactive-accent: #d8a0ac;
+  --interactive-accent-hover: color-mix(in srgb, #d8a0ac 80%, #ddd3c1);
+  --background-modifier-border-focus: #d8a0ac;
+  --background-modifier-border-hover: color-mix(in srgb, #3a332a 80%, #ddd3c1);
+  --background-modifier-active-hover: color-mix(in srgb, #d8a0ac 12%, transparent);
+  --text-selection: color-mix(in srgb, #d8a0ac 22%, transparent);
+  --text-on-accent: #1b1814;
+  --text-on-accent-inverted: #1b1814;
+  --color-red: #dd8c78;
+  --color-orange: #d8a0ac;
+  --color-yellow: #d4b06c;
+  --color-green: #a9b98a;
+  --color-blue: #d8a0ac;
+  --color-purple: #b8a8d4;
+  --color-pink: #b8a8d4;
+  --code-keyword: #b8a8d4;
+  --code-function: #d8a0ac;
+  --code-string: #a9b98a;
+  --code-value: #d8a0ac;
+  --code-property: #d4b06c;
+  --code-tag: #dd8c78;
+}
+.theme-light.mc-zen-haru {
+  --mc-bg: #f1ebe0;
+  --mc-surface: #e8e0d1;
+  --mc-code-bg: #e6ddce;
+  --mc-border: #d6cab6;
+  --mc-text: #3b322a;
+  --mc-code-text: #3b322a;
+  --mc-muted: #625d4f;
+  --mc-dim: #4d463b;
+  --mc-green: #56663a;
+  --mc-amber: #765819;
+  --mc-red: #953a2a;
+  --mc-indigo: #8a4656;
+  --mc-violet: #62537e;
+  --mc-pink: #62537e;
+  --mc-orange: #8a4656;
+  --accent-h: 346;
+  --accent-s: 33%;
+  --accent-l: 41%;
+  --text-accent: #8a4656;
+  --text-accent-hover: color-mix(in srgb, #8a4656 80%, #3b322a);
+  --interactive-accent: #8a4656;
+  --interactive-accent-hover: color-mix(in srgb, #8a4656 80%, #3b322a);
+  --background-modifier-border-focus: #8a4656;
+  --background-modifier-border-hover: color-mix(in srgb, #d6cab6 80%, #3b322a);
+  --background-modifier-active-hover: color-mix(in srgb, #8a4656 12%, transparent);
+  --text-selection: color-mix(in srgb, #8a4656 22%, transparent);
+  --text-on-accent: #f1ebe0;
+  --text-on-accent-inverted: #f1ebe0;
+  --color-red: #953a2a;
+  --color-orange: #8a4656;
+  --color-yellow: #765819;
+  --color-green: #56663a;
+  --color-blue: #8a4656;
+  --color-purple: #62537e;
+  --color-pink: #62537e;
+  --code-keyword: #62537e;
+  --code-function: #8a4656;
+  --code-string: #56663a;
+  --code-value: #8a4656;
+  --code-property: #765819;
+  --code-tag: #953a2a;
+  --background-modifier-form-field: color-mix(in srgb, #f1ebe0 60%, white);
+}
+.theme-dark.mc-zen-natsu {
+  --mc-bg: #1b1814;
+  --mc-surface: #221e19;
+  --mc-code-bg: #322c25;
+  --mc-border: #3a332a;
+  --mc-text: #ddd3c1;
+  --mc-code-text: #ddd3c1;
+  --mc-muted: #a59e8a;
+  --mc-dim: #c2b9a6;
+  --mc-green: #a9b98a;
+  --mc-amber: #d4b06c;
+  --mc-red: #dd8c78;
+  --mc-indigo: #93b8b2;
+  --mc-violet: #9cb4d8;
+  --mc-pink: #9cb4d8;
+  --mc-orange: #93b8b2;
+  --accent-h: 170;
+  --accent-s: 21%;
+  --accent-l: 65%;
+  --text-accent: #93b8b2;
+  --text-accent-hover: color-mix(in srgb, #93b8b2 80%, #ddd3c1);
+  --interactive-accent: #93b8b2;
+  --interactive-accent-hover: color-mix(in srgb, #93b8b2 80%, #ddd3c1);
+  --background-modifier-border-focus: #93b8b2;
+  --background-modifier-border-hover: color-mix(in srgb, #3a332a 80%, #ddd3c1);
+  --background-modifier-active-hover: color-mix(in srgb, #93b8b2 12%, transparent);
+  --text-selection: color-mix(in srgb, #93b8b2 22%, transparent);
+  --text-on-accent: #1b1814;
+  --text-on-accent-inverted: #1b1814;
+  --color-red: #dd8c78;
+  --color-orange: #93b8b2;
+  --color-yellow: #d4b06c;
+  --color-green: #a9b98a;
+  --color-blue: #93b8b2;
+  --color-purple: #9cb4d8;
+  --color-pink: #9cb4d8;
+  --code-keyword: #9cb4d8;
+  --code-function: #93b8b2;
+  --code-string: #a9b98a;
+  --code-value: #93b8b2;
+  --code-property: #d4b06c;
+  --code-tag: #dd8c78;
+}
+.theme-light.mc-zen-natsu {
+  --mc-bg: #f1ebe0;
+  --mc-surface: #e8e0d1;
+  --mc-code-bg: #e6ddce;
+  --mc-border: #d6cab6;
+  --mc-text: #3b322a;
+  --mc-code-text: #3b322a;
+  --mc-muted: #625d4f;
+  --mc-dim: #4d463b;
+  --mc-green: #56663a;
+  --mc-amber: #765819;
+  --mc-red: #953a2a;
+  --mc-indigo: #3a6562;
+  --mc-violet: #3d5a85;
+  --mc-pink: #3d5a85;
+  --mc-orange: #3a6562;
+  --accent-h: 176;
+  --accent-s: 27%;
+  --accent-l: 31%;
+  --text-accent: #3a6562;
+  --text-accent-hover: color-mix(in srgb, #3a6562 80%, #3b322a);
+  --interactive-accent: #3a6562;
+  --interactive-accent-hover: color-mix(in srgb, #3a6562 80%, #3b322a);
+  --background-modifier-border-focus: #3a6562;
+  --background-modifier-border-hover: color-mix(in srgb, #d6cab6 80%, #3b322a);
+  --background-modifier-active-hover: color-mix(in srgb, #3a6562 12%, transparent);
+  --text-selection: color-mix(in srgb, #3a6562 22%, transparent);
+  --text-on-accent: #f1ebe0;
+  --text-on-accent-inverted: #f1ebe0;
+  --color-red: #953a2a;
+  --color-orange: #3a6562;
+  --color-yellow: #765819;
+  --color-green: #56663a;
+  --color-blue: #3a6562;
+  --color-purple: #3d5a85;
+  --color-pink: #3d5a85;
+  --code-keyword: #3d5a85;
+  --code-function: #3a6562;
+  --code-string: #56663a;
+  --code-value: #3a6562;
+  --code-property: #765819;
+  --code-tag: #953a2a;
+  --background-modifier-form-field: color-mix(in srgb, #f1ebe0 60%, white);
 }
 .theme-dark.mc-zen {
   --mc-bg: #1b1814;

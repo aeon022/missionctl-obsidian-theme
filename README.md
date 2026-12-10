@@ -26,6 +26,7 @@ A calm, terminal-inspired theme based on the palette of [missionctl.sh](https://
 | Everforest | soft forest green | long reading and writing |
 | Rosé Pine | plum and rose | calm evening writing |
 | Zen | wabi-sabi earth tones: kinari, persimmon, moss | calm, warm focus |
+| Zen · Haru / Natsu / Fuyu | Zen with seasonal accents: plum blossom, weathered teal, indigo grey | `missionctl theme zen-season` follows the year |
 
 **Work and reading**
 
@@ -113,6 +114,7 @@ Auswahl im Plugin *Style Settings* oder *Style Manager* unter *missionctl → Fa
 | Everforest | Waldgrün, weich | lange Lese- und Schreibphasen |
 | Rosé Pine | Pflaume und Rosé | ruhiges Schreiben am Abend |
 | Zen | Wabi-Sabi-Erdtöne: Kinari, Kakishibu, Moos | ruhig und warm arbeiten |
+| Zen · Haru / Natsu / Fuyu | Zen mit Akzenten der Jahreszeit: Pflaumenblüte, verwittertes Blaugrün, Indigo-Grau | `missionctl theme zen-season` wechselt mit dem Jahr |
 
 **Arbeiten und Lesen**
 

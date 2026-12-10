@@ -68,7 +68,7 @@ BASE = {
     ("dark", "abyss"): "02141c 072029 051a23 12404d c3e8ea 55808a 6f9fa8 d58cff ff8fd0 ffa06b 2ee6c8 6fe39a ff6b8b f2d57a",
     ("light", "abyss"): "eef8f8 e0f1f1 e4f3f3 bcdcdd 07323c 6f949a 4a737a 7a38b0 a8327a a85010 00796b 1f7a45 b52a4e 7d5f00",
 }
-LABELS = {"github": "GitHub", "rose-pine": "Rosé Pine"}
+LABELS = {"github": "GitHub", "rose-pine": "Rosé Pine", "zen-haru": "Zen · Haru (spring)", "zen-natsu": "Zen · Natsu (summer)", "zen-fuyu": "Zen · Fuyu (winter)"}
 
 
 def web_base(path, mode):
