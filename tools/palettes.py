@@ -39,8 +39,6 @@ BASE = {
     ("light", "rose-pine"): "faf4ed f2e9e1 f4ede8 dfdad9 575279 9893a5 797593 907aa9 d7827e d7827e",
     ("dark", "space"): "080e18 0e1620 131d2c 1f3350 b4c2d2 8aa2c0 8aa2c0 9a8ee0 c79adf e09a5a",
     ("light", "space"): "f2f6fa eaf0f6 e6eef5 c0d0e0 18304a 43628a 43628a 5048b8 9a3f8a a35a12",
-    ("dark", "zen"): "1b1814 221e19 25211c 3a332a e3d9c7 a59e8a c2b9a6 d6b0aa d6b0aa d49c7a",
-    ("light", "zen"): "f1ebe0 e8e0d1 ebe4d6 d6cab6 3b322a 625d4f 4d463b 835450 835450 8a4f32",
     ("dark", "amber"): "0c0b08 12100c 191610 322b1d c4ad78 8d7a4e a8935f d0a060 e8905a e8743b",
     ("light", "amber"): "f2f2ef e9e9e5 e4e4df cfcfc8 2b2b25 66665c 4d4d44 6a4a7a 94456a a04a10",
     ("dark", "paper"): "0a0a0a 101010 161616 2e2e2e d0d0d0 9a9a9a b0b0b0 b8b0d0 d0b0c0 d0b090",
@@ -71,6 +69,21 @@ BASE = {
     ("light", "abyss"): "eef8f8 e0f1f1 e4f3f3 bcdcdd 07323c 6f949a 4a737a 7a38b0 a8327a a85010 00796b 1f7a45 b52a4e 7d5f00",
 }
 LABELS = {"github": "GitHub", "rose-pine": "Rosé Pine"}
+
+
+def web_base(path, mode):
+    """Presets with web keys (bg0 … accent2) are the single source: no BASE row needed."""
+    src = path.read_text()
+    get = lambda k: (m := re.search(rf'^{k}:\n(?:  .*\n)*?  {mode}: *"#(\w{{6}})"', src, re.M)) and m.group(1)
+    keys = ("bg0", "bg1", "bg3", "line", "text", "muted", "mid", "accent2", "accent2", "blue")
+    vals = [get(k) for k in keys]
+    return " ".join(vals) if all(vals) else None
+
+
+for _p in sorted(PRESETS.glob("*.yaml")):
+    for _m in ("dark", "light"):
+        if (_b := web_base(_p, _m)):
+            BASE[(_m, _p.stem)] = _b
 
 
 def rgb(h):
