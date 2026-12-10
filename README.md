@@ -25,7 +25,7 @@ A calm, terminal-inspired theme based on the palette of [missionctl.sh](https://
 | Graphite | default: soft grey, mint | everyday all-rounder |
 | Everforest | soft forest green | long reading and writing |
 | Rosé Pine | plum and rose | calm evening writing |
-| Zen | grey with dusty rose | distraction-free work |
+| Zen | wabi-sabi earth tones: kinari, persimmon, moss | calm, warm focus |
 
 **Work and reading**
 
@@ -112,7 +112,7 @@ Auswahl im Plugin *Style Settings* oder *Style Manager* unter *missionctl → Fa
 | Graphite | Standard: gedämpftes Grau, Mint | Alltag, Allrounder |
 | Everforest | Waldgrün, weich | lange Lese- und Schreibphasen |
 | Rosé Pine | Pflaume und Rosé | ruhiges Schreiben am Abend |
-| Zen | Grau mit Altrosa | ohne Ablenkung arbeiten |
+| Zen | Wabi-Sabi-Erdtöne: Kinari, Kakishibu, Moos | ruhig und warm arbeiten |
 
 **Arbeiten und Lesen**
 
