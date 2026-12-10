@@ -13,7 +13,7 @@ A calm, terminal-inspired theme based on the palette of [missionctl.sh](https://
 
 ## Colour schemes
 
-25 schemes, each light and dark, so automatic light/dark keeps your choice. Pick one with the *Style Settings* (or *Style Manager*) plugin under *missionctl → Colour scheme*; without it you get Graphite. The same schemes exist in the missionctl terminal apps (key **T**; Graphite is Obsidian only).
+31 schemes, each light and dark, so automatic light/dark keeps your choice. Pick one with the *Style Settings* (or *Style Manager*) plugin under *missionctl → Colour scheme*; without it you get Graphite. The same schemes exist in the missionctl terminal apps (key **T**; Graphite is Obsidian only).
 
 **Writing**
 
